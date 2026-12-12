@@ -1,11 +1,10 @@
 <!-- ky-reader:start -->
-<p align="center"><img src="assets/ky/mark.svg" alt="" width="54"/></p>
 <a name="rating-aware-recommendation-project"></a>
-<h1 align="center" id="project-title">Rating Aware Recommendation Project</h1>
-<p align="center">평점 정보를 그래프 필터에 반영해 추천 순위를 계산합니다.</p>
-<p align="center"><a href="README.md">한국어</a> &nbsp; · &nbsp; <a href="en/README.md">English</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Rating-Aware-Recommendation-Project"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md"><img src="assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md"><img src="assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md"><img src="assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md"><img src="assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md"><img src="assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="assets/ky/rule.svg" alt="" width="560"/></p>
+<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/ky/mark-static.svg"><img src="assets/ky/mark.svg" width="34" alt="" /></picture></p>
+<h1 id="project-title">Rating Aware Recommendation Project</h1>
+<p>평점 정보를 그래프 필터에 반영해 추천 순위를 계산합니다.</p>
+<p><a href="README.md">한국어</a> &nbsp;·&nbsp; <a href="en/README.md">English</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Rating-Aware-Recommendation-Project">웹에서 보기 ↗</a></p>
+<p><a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md">LEVEL 1 · Beginner</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md">LEVEL 2 · Explorer</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md">LEVEL 3 · Practitioner</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md">LEVEL 4 · Advanced</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md">LEVEL 5 · Expert</a></p>
 <!-- ky-reader:end -->
 
 <a name="사용자-평점-기반-그래프-추천"></a>
@@ -13,9 +12,6 @@
 <a name="performance-improvement-of-recommendation-systems-using-user-evaluation-information"></a>
 
 <a id="-rating-aware-recommendation-project"></a>
-
-
-
 
 사용자 평점을 반영한 그래프 필터로 추천 순위를 만드는 연구입니다.
 
@@ -59,8 +55,6 @@ Performance Improvement of Recommendation Systems using User Evaluation Informat
 
 <a id="-연구-핵심"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 연구 요약
 
 상호작용 그래프와 평점 정보를 결합하여 추천 순위를 평가하는 원고입니다.
@@ -74,14 +68,11 @@ Performance Improvement of Recommendation Systems using User Evaluation Informat
 
 <a name="preview"></a>
 
-
 [근거 파일 보기](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306)
 
 <a name="input-processing-output"></a>
 
 <a id="-입력처리출력"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 입력·처리·출력
 
@@ -96,8 +87,6 @@ Performance Improvement of Recommendation Systems using User Evaluation Informat
 
 <a id="-논문과-최신-자료"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 논문과 최신 자료
 
 | 자료 | 원문 파일 |
@@ -108,8 +97,6 @@ Performance Improvement of Recommendation Systems using User Evaluation Informat
 
 <a id="️-차수별-프로젝트-안내"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 전체 차수
 
 | 차수·단계 | 주요 내용 | 자료 · 직전 비교 |
@@ -119,10 +106,7 @@ Performance Improvement of Recommendation Systems using User Evaluation Informat
 | **[3차 · 사물인터넷학회 양식 원고](docs/revisions/paper-3.md)** | 국영문 초록·제목·양식을 정리한 편집 단계이며, 같은 연구의 여러 참고문헌 판을 구분해 읽습니다. | [폴더](%EB%85%BC%EB%AC%B8)<br>[전체 비교](docs/revision-diffs/paper-3-%EC%97%B4%EB%9E%8C.md) |
 | **[최종 원고](docs/revisions/final.md)** | <a id="layout18-table-4-row-4-field-1"></a>사용자 평점 정보를 기존 상호 작용 그래프와 결합해 추천 순위의 성능을 비교한 당시 10 쪽 투고 원고를 설명하는 단계입니다.<br>현재 9쪽 게재본은 공식 KCI 페이지에서 확인합니다. | [폴더](%EB%85%BC%EB%AC%B8)<br>[전체 비교](docs/revision-diffs/final-%EC%97%B4%EB%9E%8C.md) |
 
-
 <a id="-프로젝트-소개"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 연구 방법
 
@@ -151,8 +135,6 @@ F --> G[추천 순위와 지표 평가]
 <a name="structure"></a>
 <a id="-저장소-구성"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 저장소 구성
 
 ```text
@@ -167,11 +149,9 @@ F --> G[추천 순위와 지표 평가]
 
 <a id="-평점-정보와-가중-결합"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 평점 정보와 가중 결합
 
-**ML-100K, ML-Latest-Small, ML-1M, CiaoDVD를 사용한 비교를 설명합니다.**
+ML-100K, ML-Latest-Small, ML-1M, CiaoDVD를 사용한 비교를 설명합니다.
 
 평점 임계값은 추가 그래프에 남길 상호 작용을 고르는 기준입니다. 기존 그래프를 함께 사용하는 이유는 낮은 평점의 상호 작용까지 모두 버리면서 생길 수 있는 정보 손실을 줄이기 위해서입니다.
 
@@ -181,8 +161,6 @@ F --> G[추천 순위와 지표 평가]
 
 <a name="quick-start"></a>
 <a id="-원고-읽기"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 원고 읽기
 
@@ -197,8 +175,6 @@ F --> G[추천 순위와 지표 평가]
 <a name="data"></a>
 <a id="-자료-구성과-결과-해석"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 자료 구성과 결과 해석
 
 현재 게재본은 공식 KCI 페이지로 안내하고 기존 편집 원본은 투고 원고로 보존합니다. 1~3차의 수정 내용은 변경 설명과 비교 이력에 남겼습니다.
@@ -211,7 +187,7 @@ F --> G[추천 순위와 지표 평가]
 
 ### 원고가 보고한 결과와 한계
 
-**원고의 Ratings2는 24개 데이터셋·지표 조합 중 23개에서 향상을 보고하며, ML-1M MRR @10은 0.5603에서 0.5601로 감소합니다.**
+원고의 Ratings2는 24개 데이터셋·지표 조합 중 23개에서 향상을 보고하며, ML-1M MRR @10은 0.5603에서 0.5601로 감소합니다.
 
 Ratings5는 24개 모두 향상했다고 보고합니다.
 
@@ -234,8 +210,6 @@ F1은 추천 목록의 정밀도·재현율을 함께, MRR은 정답의 순위�
 
 <a id="-문제-해결"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 문제 해결
 
 | 상황 | 확인할 내용 |
@@ -247,8 +221,6 @@ F1은 추천 목록의 정밀도·재현율을 함께, MRR은 정답의 순위�
 현재 최종 원고는 [공식 게재 페이지](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306)입니다. 이전 초안은 해당 차수의 자료로 구분합니다.
 
 <a id="-현재-첨부-문서"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 최신 문서와 변경 이력
 
@@ -265,8 +237,6 @@ F1은 추천 목록의 정밀도·재현율을 함께, MRR은 정답의 순위�
 <a name="research-details"></a>
 
 <a id="-연구구현의-세부-흐름"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 차수별 방법과 조건
 
@@ -289,7 +259,6 @@ F1은 추천 목록의 정밀도·재현율을 함께, MRR은 정답의 순위�
 | <a id="layout18-table-9-row-4"></a> 이중 경로 | 기존 전체 상호작용 경로와 평점 정보를 이용한 경로를 결합합니다. |
 | <a id="layout18-table-9-row-5"></a> 평가 지표 | F1·MRR·NDCG를 K5·10과 데이터셋별로 나누어 읽습니다. |
 | <a id="layout18-table-9-row-6"></a> 기본 결합 | 기본 5:5 비율과 Ratings5의 데이터셋별 예외를 표와 함께 확인합니다. |
-
 
 | 입력·실행 조건 | 내용 |
 | :---: | :--- |
@@ -369,7 +338,6 @@ F1은 추천 목록의 정밀도·재현율을 함께, MRR은 정답의 순위�
 | <a id="layout18-table-15-row-5"></a> 평가 지표 | F1·MRR·NDCG를 K5·10과 데이터셋별로 나누어 읽습니다. |
 | <a id="layout18-table-15-row-6"></a> 기본 결합 | 기본 5:5 비율과 Ratings5의 데이터셋별 예외를 표와 함께 확인합니다. |
 
-
 | 입력·실행 조건 | 내용 |
 | :---: | :--- |
 | **데이터셋** | ML-100K·ML-Latest-Small·ML-1M·CiaoDVD |
@@ -408,7 +376,6 @@ F1은 추천 목록의 정밀도·재현율을 함께, MRR은 정답의 순위�
 | <a id="layout18-table-18-row-4"></a> 이중 경로 | 기존 전체 상호작용 경로와 평점 정보를 이용한 경로를 결합합니다. |
 | <a id="layout18-table-18-row-5"></a> 평가 지표 | F1·MRR·NDCG를 K5·10과 데이터셋별로 나누어 읽습니다. |
 | <a id="layout18-table-18-row-6"></a> 기본 결합 | 기본 5:5 비율과 Ratings5의 데이터셋별 예외를 표와 함께 확인합니다. |
-
 
 | 입력·실행 조건 | 내용 |
 | :---: | :--- |

@@ -1,11 +1,10 @@
 <!-- ky-reader:start -->
-<p align="center"><img src="../assets/ky/mark.svg" alt="" width="54"/></p>
 <a name="rating-aware-recommendation-project"></a>
-<h1 align="center" id="project-title">Rating Aware Recommendation Project</h1>
-<p align="center">Use ratings in a graph filter to rank recommendations.</p>
-<p align="center"><a href="../README.md">한국어</a> &nbsp; · &nbsp; <a href="README.md">English</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=en#project=Rating-Aware-Recommendation-Project"><strong>Open explorer ↗</strong></a></p>
-<p align="center"><a href="docs/levels/level1.md"><img src="../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="docs/levels/level2.md"><img src="../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="docs/levels/level3.md"><img src="../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="docs/levels/level4.md"><img src="../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="docs/levels/level5.md"><img src="../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/ky/mark-static.svg"><img src="../assets/ky/mark.svg" width="34" alt="" /></picture></p>
+<h1 id="project-title">Rating Aware Recommendation Project</h1>
+<p>Use ratings in a graph filter to rank recommendations.</p>
+<p><a href="../README.md">한국어</a> &nbsp;·&nbsp; <a href="README.md">English</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=en#project=Rating-Aware-Recommendation-Project">Open explorer ↗</a></p>
+<p><a href="docs/levels/level1.md">LEVEL 1 · Beginner</a> &nbsp;·&nbsp; <a href="docs/levels/level2.md">LEVEL 2 · Explorer</a> &nbsp;·&nbsp; <a href="docs/levels/level3.md">LEVEL 3 · Practitioner</a> &nbsp;·&nbsp; <a href="docs/levels/level4.md">LEVEL 4 · Advanced</a> &nbsp;·&nbsp; <a href="docs/levels/level5.md">LEVEL 5 · Expert</a></p>
 <!-- ky-reader:end -->
 
 <a name="사용자-평점-기반-그래프-추천"></a>
@@ -13,9 +12,6 @@
 <a name="performance-improvement-of-recommendation-systems-using-user-evaluation-information"></a>
 
 <a id="-rating-aware-recommendation-project"></a>
-
-
-
 
 This study produces recommendation rankings using graph filters that incorporate user ratings.
 
@@ -35,7 +31,7 @@ Read the complete 9-page published version through the [official KCI page](https
 
 The cover gives DOI 10.20465/KIOTS.2026.12.5.025; KCI is the reading link.
 
-**The HWP is the earlier submission manuscript.**
+The HWP is the earlier submission manuscript.
 
 The published PDF is not attached to this repository.
 
@@ -59,8 +55,6 @@ Performance Improvement of Recommendation Systems using User Evaluation Informat
 
 <a id="-연구-핵심"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Research overview
 
 The manuscript evaluates recommendation rankings by combining an interaction graph with rating information.
@@ -74,14 +68,11 @@ It describes the recommendation-graph construction and dataset-specific comparis
 
 <a name="preview"></a>
 
-
 [Open the source](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306)
 
 <a name="input-processing-output"></a>
 
 <a id="-입력처리출력"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Input, processing, and output
 
@@ -96,8 +87,6 @@ It describes the recommendation-graph construction and dataset-specific comparis
 
 <a id="-논문과-최신-자료"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Paper and current materials
 
 | Material | Original source |
@@ -108,8 +97,6 @@ It describes the recommendation-graph construction and dataset-specific comparis
 
 <a id="️-차수별-프로젝트-안내"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## All revisions
 
 | Revision or stage | Main content | Materials and comparison with the previous version |
@@ -119,10 +106,7 @@ It describes the recommendation-graph construction and dataset-specific comparis
 | [Revision 3 · Institute-of-Internet-of-Things format (Korean source)](../docs/revisions/paper-3.md) | An editing stage for Korean/English abstracts, titles, and formatting; distinguish the different reference-list versions of the same study. | [Folder](../%EB%85%BC%EB%AC%B8)<br>[Full comparison (Korean source)](../docs/revision-diffs/paper-3-%EC%97%B4%EB%9E%8C.md) |
 | **[Final manuscript (Korean source)](../docs/revisions/final.md)** | <a id="layout18-table-4-row-4-field-1"></a>This stage describes the then-current 10-page submission manuscript comparing recommendation rankings by combining user ratings with the original interaction graph.<br>The current 9-page published version is on the official KCI page. | [Folder](../%EB%85%BC%EB%AC%B8)<br>[Full comparison (Korean source)](../docs/revision-diffs/final-%EC%97%B4%EB%9E%8C.md) |
 
-
 <a id="-프로젝트-소개"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Research method
 
@@ -151,8 +135,6 @@ F --> G[Recommendation rankings and metric evaluation]
 <a name="structure"></a>
 <a id="-저장소-구성"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Repository structure
 
 ```text
@@ -167,11 +149,9 @@ F --> G[Recommendation rankings and metric evaluation]
 
 <a id="-평점-정보와-가중-결합"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Rating information and weighted combination
 
-**The comparison uses ML-100K, ML-Latest-Small, ML-1M, and CiaoDVD.**
+The comparison uses ML-100K, ML-Latest-Small, ML-1M, and CiaoDVD.
 
 A rating threshold selects interactions retained in the additional graph.
 
@@ -188,8 +168,6 @@ The manuscript's environment table records the environment and package versions 
 <a name="quick-start"></a>
 <a id="-원고-읽기"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Reading the paper
 
 1.
@@ -203,11 +181,9 @@ The research paper describes a recommendation method combining user ratings and 
 <a name="data"></a>
 <a id="-자료-구성과-결과-해석"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Materials and interpretation
 
-**The current published version is linked through the official KCI page; earlier editable originals are preserved as submission manuscripts.**
+The current published version is linked through the official KCI page; earlier editable originals are preserved as submission manuscripts.
 
 Changes in Revisions 1~3 remain in descriptions and comparison history.
 
@@ -223,7 +199,7 @@ Earlier public versions are available through Git history.
 
 ### Reported results and limitations
 
-**The manuscript reports improvements for Ratings2 in 23 of 24 dataset/metric combinations; ML-1M MRR @10 decreases from 0.5603 to 0.5601.**
+The manuscript reports improvements for Ratings2 in 23 of 24 dataset/metric combinations; ML-1M MRR @10 decreases from 0.5603 to 0.5601.
 
 Ratings5 reportedly improves all 24 combinations.
 
@@ -254,8 +230,6 @@ The influence of graph weights also needs evaluation.
 
 <a id="-문제-해결"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Questions and checks
 
 | Situation | What to check |
@@ -268,11 +242,9 @@ The current final paper is on the [official publication page](https://www.kci.go
 
 <a id="-현재-첨부-문서"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Current documents and change history
 
-**These are the current originals and their comparison with the previous public version.**
+These are the current originals and their comparison with the previous public version.
 
 Earlier manuscripts, presentations, and code can be found in the all-revisions table.
 
@@ -285,8 +257,6 @@ Earlier manuscripts, presentations, and code can be found in the all-revisions t
 <a name="research-details"></a>
 
 <a id="-연구구현의-세부-흐름"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Methods and conditions by revision
 
@@ -309,7 +279,6 @@ The early editing stage covering the 06.17·06.22·06.29 revisions and an Englis
 | <a id="layout18-table-9-row-4"></a> Dual workflows | Combine the original complete-interaction workflow with the rating-information workflow. |
 | <a id="layout18-table-9-row-5"></a> Evaluation metrics | Read F1, MRR, and NDCG separately for K5·10 and each dataset. |
 | <a id="layout18-table-9-row-6"></a> Default combination | Check the default 5:5 ratio and dataset-specific Ratings5 exceptions against the tables. |
-
 
 | Input or condition | Description |
 | :--- | :--- |
@@ -397,7 +366,6 @@ An editing stage for Korean/English abstracts, titles, and formatting; distingui
 | <a id="layout18-table-15-row-5"></a> Evaluation metrics | Read F1, MRR, and NDCG separately for K5·10 and each dataset. |
 | <a id="layout18-table-15-row-6"></a> Default combination | Check the default 5:5 ratio and dataset-specific Ratings5 exceptions against the tables. |
 
-
 | Input or condition | Description |
 | :--- | :--- |
 | **Datasets** | ML-100K·ML-Latest-Small·ML-1M·CiaoDVD |
@@ -442,7 +410,6 @@ The current 9-page published version is on the official KCI page.
 | <a id="layout18-table-18-row-4"></a> Dual workflows | Combine the original complete-interaction workflow with the rating-information workflow. |
 | <a id="layout18-table-18-row-5"></a> Evaluation metrics | Read F1, MRR, and NDCG separately for K5·10 and each dataset. |
 | <a id="layout18-table-18-row-6"></a> Default combination | Check the default 5:5 ratio and dataset-specific Ratings5 exceptions against the tables. |
-
 
 | Input or condition | Description |
 | :--- | :--- |

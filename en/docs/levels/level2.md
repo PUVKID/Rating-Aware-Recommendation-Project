@@ -6,6 +6,11 @@
 
 # Rating-Aware Recommendation · Level 2 — Explorer
 
-The graph links users and items. Rating information changes the weight given to interactions during filtering.
+<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
+
+**The graph links users and items.**
+
+Rating information changes the weight given to interactions during filtering.
 
 [Full project guide](../../README.md) · [Korean level 2](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md)

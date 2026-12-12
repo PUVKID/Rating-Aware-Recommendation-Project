@@ -6,6 +6,11 @@
 
 # Rating-Aware Recommendation · Level 5 — Expert
 
-Exclude held-out ratings from every fitting step. Compare ranking quality at the same cutoff and inspect users with sparse histories.
+<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
+
+**Exclude held-out ratings from every fitting step.**
+
+Compare ranking quality at the same cutoff and inspect users with sparse histories.
 
 [Full project guide](../../README.md) · [Korean level 5](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md)

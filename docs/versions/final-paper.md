@@ -10,15 +10,15 @@
 
 <!-- reading-levels17:start -->
 <details>
-<summary>읽기 수준 선택</summary>
+<summary><strong>읽기 수준 선택</strong></summary>
 
 | 레벨 | 읽는 목적 |
-| --- | --- |
-| [LEVEL 1 - Beginner](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md) | 목적과 입력·출력을 쉬운 말로 이해하기 |
-| [LEVEL 2 - Explorer](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md) | 주요 기능과 전체 처리 흐름 살펴보기 |
-| [LEVEL 3 - Practitioner](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md) | 설정·실행 순서와 결과 확인하기 |
-| [LEVEL 4 - Advanced](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md) | 구현 선택과 조건·한계 비교하기 |
-| [LEVEL 5 - Expert](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md) | 세부 근거와 재현 조건 검토하기 |
+| :---: | :--- |
+| **[LEVEL 1 - Beginner](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md)** | 목적과 입력·출력을 쉬운 말로 이해하기 |
+| **[LEVEL 2 - Explorer](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md)** | 주요 기능과 전체 처리 흐름 살펴보기 |
+| **[LEVEL 3 - Practitioner](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md)** | 설정·실행 순서와 결과 확인하기 |
+| **[LEVEL 4 - Advanced](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md)** | 구현 선택과 조건·한계 비교하기 |
+| **[LEVEL 5 - Expert](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md)** | 세부 근거와 재현 조건 검토하기 |
 
 </details>
 
@@ -42,19 +42,25 @@
 
 <a id="-이-자료를-읽는-순서"></a>
 
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 이 자료를 읽는 순서
 
-1. 초록에서 전체 상호작용·평점 그래프의 두 경로를 파악합니다.
+1.
+
+초록에서 전체 상호작용·평점 그래프의 두 경로를 파악합니다.
 2. 방법의 그래프 필터와 가중 결합식을 읽고 표의 하이퍼파라미터를 확인합니다.
 3. 네 데이터셋의 K5·10 결과를 지표별로 비교합니다.
 4. 개선한 조합과 ML-1M MRR @10의 예외를 함께 읽고 결합 비율의 영향을 확인합니다.
 
 <a id="-연결된-내용"></a>
 
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 연결된 내용
 
 | 구성 | 읽을 내용 |
-| --- | --- |
+| :---: | :--- |
 | <a id="layout18-table-1-row-1"></a> 최종 전체 본문 | 현재 게재본은 공식 페이지로 안내하고 사진을 포함한 기존 HWP는 투고 원고로 보존합니다. |
 | <a id="layout18-table-1-row-2"></a> 보고 결과 | 네 데이터셋 × 두 K× 세 지표 24 조합에서 Ratings2는 23개, Ratings5는 24개 개선을 보고합니다. |
 | <a id="layout18-table-1-row-3"></a> 평점 그래프 | 임계값 2·5 이상인 평가 정보를 이용해 Ratings2·Ratings5를 구성합니다. |
@@ -64,6 +70,8 @@
 
 
 <a id="-해석-범위"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 해석 범위
 

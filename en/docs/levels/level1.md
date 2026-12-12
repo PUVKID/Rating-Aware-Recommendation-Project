@@ -6,6 +6,11 @@
 
 # Rating-Aware Recommendation · Level 1 — Beginner
 
-Two people may have seen the same item and rated it very differently. Those ratings can change the recommendations.
+<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
+
+**Two people may have seen the same item and rated it very differently.**
+
+Those ratings can change the recommendations.
 
 [Full project guide](../../README.md) · [Korean level 1](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md)

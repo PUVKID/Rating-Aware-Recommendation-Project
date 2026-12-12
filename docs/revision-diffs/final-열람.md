@@ -1,7 +1,10 @@
 # 차수 전체 비교
 
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
+
 | 부분 | 시작 자료 | 읽기 |
-| --- | --- | --- |
+| ---: | :--- | :---: |
 | 1 / 2 | /dev/null | [비교 읽기](../%EB%B9%84%EA%B5%90%EC%9E%90%EB%A3%8C/final-%EC%97%B4%EB%9E%8C_bed9d4b1/%EB%B9%84%EA%B5%90_001.md) |
 | 2 / 2 | 논문/최종_원문_논문.pdf | [비교 읽기](../%EB%B9%84%EA%B5%90%EC%9E%90%EB%A3%8C/final-%EC%97%B4%EB%9E%8C_bed9d4b1/%EB%B9%84%EA%B5%90_002.md) |
 

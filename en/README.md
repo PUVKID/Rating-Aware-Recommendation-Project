@@ -1,10 +1,12 @@
 <!-- ky-reader:start -->
 <a name="rating-aware-recommendation-project"></a>
-<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/ky/mark-static.svg"><img src="../assets/ky/mark.svg" width="34" alt="" /></picture></p>
-<h1 id="project-title">Rating Aware Recommendation Project</h1>
+<p><a href="https://puvkid.github.io/PUVKID/?lang=en#project=Rating-Aware-Recommendation-Project"><img alt="PUVKID" src="https://raw.githubusercontent.com/PUVKID/PUVKID/main/assets/pages-style/v1/logo.svg" width="38" /></a></p>
+<h1 id="project-title">Rating-Aware Recommender</h1>
 <p>Use ratings in a graph filter to rank recommendations.</p>
-<p><a href="../README.md">한국어</a> &nbsp;·&nbsp; <a href="README.md">English</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=en#project=Rating-Aware-Recommendation-Project">Open explorer ↗</a></p>
-<p><a href="docs/levels/level1.md">LEVEL 1 · Beginner</a> &nbsp;·&nbsp; <a href="docs/levels/level2.md">LEVEL 2 · Explorer</a> &nbsp;·&nbsp; <a href="docs/levels/level3.md">LEVEL 3 · Practitioner</a> &nbsp;·&nbsp; <a href="docs/levels/level4.md">LEVEL 4 · Advanced</a> &nbsp;·&nbsp; <a href="docs/levels/level5.md">LEVEL 5 · Expert</a></p>
+<p><a href="https://puvkid.github.io/PUVKID/?lang=en#project=Rating-Aware-Recommendation-Project">Open portfolio ↗</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=en#project=Rating-Aware-Recommendation-Project&amp;view=rounds">Revisions</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=en#project=Rating-Aware-Recommendation-Project&amp;view=docs">Documents</a> &nbsp;·&nbsp; <a href="../README.md">한국어</a> &nbsp;·&nbsp; <a href="README.md">English</a></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PUVKID/PUVKID/main/assets/pages-style/v1/Rating-Aware-Recommendation-Project-dark.svg" /><img alt="User ratings → Apply rating criteria → Graph filtering → Rank candidates → Evaluate NDCG and MRR" src="https://raw.githubusercontent.com/PUVKID/PUVKID/main/assets/pages-style/v1/Rating-Aware-Recommendation-Project-light.svg" width="540" /></picture></p>
+<p>User ratings → Apply rating criteria → Graph filtering → Rank candidates → Evaluate NDCG and MRR</p>
+<p><strong>Reading level</strong> &nbsp; <a href="docs/levels/level1.md">1 Beginner</a> &nbsp;·&nbsp; <a href="docs/levels/level2.md">2 Explorer</a> &nbsp;·&nbsp; <a href="docs/levels/level3.md">3 Practitioner</a> &nbsp;·&nbsp; <a href="docs/levels/level4.md">4 Advanced</a> &nbsp;·&nbsp; <a href="docs/levels/level5.md">5 Expert</a></p>
 <!-- ky-reader:end -->
 
 <a name="사용자-평점-기반-그래프-추천"></a>

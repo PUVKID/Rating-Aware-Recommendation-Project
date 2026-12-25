@@ -13,3 +13,10 @@ Exclude held-out ratings from every fitting step.
 Compare ranking quality at the same cutoff and inspect users with sparse histories.
 
 [Full project guide](../../README.md) · [Korean level 5](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md)
+
+## Stages at this reading level
+
+- [Revision 1 · Early manuscript sequence](../revisions/paper-1.md#user-content-reading-level-5)
+- [Revision 2 · Ranking evaluation settings](../revisions/paper-2.md#user-content-reading-level-5)
+- [Revision 3 · Journal-format editing](../revisions/paper-3.md#user-content-reading-level-5)
+- [Final submission · Ranking results and the published paper](../revisions/final.md#user-content-reading-level-5)

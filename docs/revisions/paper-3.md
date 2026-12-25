@@ -36,6 +36,8 @@
 
 ## LEVEL 1 - Beginner
 
+[English · same level](../../en/docs/revisions/paper-3.md#user-content-reading-level-1)
+
 [이 수준의 프로젝트 전체 안내](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md) · [같은 수준 프로필](https://github.com/PUVKID/PUVKID/blob/main/docs/읽기안내/레벨1.md)
 
 | 항목 | 이 차수의 내용 |
@@ -136,6 +138,8 @@ Ratings2는 24개 비교 중 23개, Ratings5는 24개 모두 향상을 보고합
 
 ## LEVEL 2 - Explorer
 
+[English · same level](../../en/docs/revisions/paper-3.md#user-content-reading-level-2)
+
 [이 수준의 프로젝트 전체 안내](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md) · [같은 수준 프로필](https://github.com/PUVKID/PUVKID/blob/main/docs/읽기안내/레벨2.md)
 
 | 항목 | 이 차수의 내용 |
@@ -203,7 +207,7 @@ Ratings2는 24개 비교 중 23개, Ratings5는 24개 모두 향상을 보고합
 3. 네 데이터셋의 K5·10 결과를 지표별로 비교합니다.
 4. 개선한 조합과 ML-1M MRR @10의 예외를 함께 읽고 결합 비율의 영향을 확인합니다.
 
-네 데이터셋의 결과 표를 같은 지표끼리 비교합니다. F1은 추천의 적중과 정답 포함, MRR은 정답 순위, NDCG는 순위별 관련 도를 봅니다. 추천 5개와 10개의 결과도 분리합니다.
+네 데이터셋의 결과 표를 같은 지표끼리 비교합니다. F1은 추천의 적중과 정답 포함, MRR은 정답 순위, NDCG는 순위별 관련도를 봅니다. 추천 5개와 10개의 결과도 분리합니다.
 
 ### LEVEL 2 · 결과를 확인하는 방법
 
@@ -237,6 +241,8 @@ MRR·F1·NDCG는 다른 평가이므로 일부 개선만으로 전부 우수하�
 <a id="reading-level-3"></a>
 
 ## LEVEL 3 - Practitioner
+
+[English · same level](../../en/docs/revisions/paper-3.md#user-content-reading-level-3)
 
 [이 수준의 프로젝트 전체 안내](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md) · [같은 수준 프로필](https://github.com/PUVKID/PUVKID/blob/main/docs/읽기안내/레벨3.md)
 
@@ -338,6 +344,8 @@ ML-100K·ML-Latest-Small·ML-1M·CiaoDVD의 자료 조건을 확인합니다. Ra
 
 ## LEVEL 4 - Advanced
 
+[English · same level](../../en/docs/revisions/paper-3.md#user-content-reading-level-4)
+
 [이 수준의 프로젝트 전체 안내](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md) · [같은 수준 프로필](https://github.com/PUVKID/PUVKID/blob/main/docs/읽기안내/레벨4.md)
 
 | 항목 | 이 차수의 내용 |
@@ -437,6 +445,8 @@ Ratings2의 ML-1M 열화와 작은 개선을 유지합니다. CiaoDVD는 K5에�
 <a id="reading-level-5"></a>
 
 ## LEVEL 5 - Expert
+
+[English · same level](../../en/docs/revisions/paper-3.md#user-content-reading-level-5)
 
 [전문가 수준 프로젝트 안내](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md) · [같은 수준 프로필](https://github.com/PUVKID/PUVKID/blob/main/docs/읽기안내/레벨5.md)
 

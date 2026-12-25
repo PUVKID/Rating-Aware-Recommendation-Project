@@ -13,3 +13,10 @@ Two people may have seen the same item and rated it very differently.
 Those ratings can change the recommendations.
 
 [Full project guide](../../README.md) · [Korean level 1](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md)
+
+## Stages at this reading level
+
+- [Revision 1 · Early manuscript sequence](../revisions/paper-1.md#user-content-reading-level-1)
+- [Revision 2 · Ranking evaluation settings](../revisions/paper-2.md#user-content-reading-level-1)
+- [Revision 3 · Journal-format editing](../revisions/paper-3.md#user-content-reading-level-1)
+- [Final submission · Ranking results and the published paper](../revisions/final.md#user-content-reading-level-1)

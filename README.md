@@ -111,10 +111,10 @@ Performance Improvement of Recommendation Systems using User Evaluation Informat
 
 | 차수·단계 | 주요 내용 | 자료 · 직전 비교 |
 | :--- | :--- | :---: |
-| **[1차 · 06.17/06.22/06.29 원고 묶음](docs/revisions/paper-1.md)** | 06.17·06.22·06.29의 수정본과 영문 원고가 이어진 초기 편집 단계입니다. | [폴더](%EC%9B%90%EA%B3%A0%EB%8B%A8%EA%B3%84/1%EC%B0%A8)<br>[전체 비교](docs/revision-diffs/paper-1-%EC%97%B4%EB%9E%8C.md) |
-| **[2차 원고](docs/revisions/paper-2.md)** | <a id="layout18-table-4-row-2-field-1"></a>평가 대상을 네 데이터셋으로 정리하고 평점 임계값·결합 비율과 지표의 예외를 명확히 한 원고 단계입니다. | [폴더](%EB%85%BC%EB%AC%B8)<br>[전체 비교](docs/revision-diffs/paper-2-%EC%97%B4%EB%9E%8C.md) |
-| **[3차 · 사물인터넷학회 양식 원고](docs/revisions/paper-3.md)** | 국영문 초록·제목·양식을 정리한 편집 단계이며, 같은 연구의 여러 참고문헌 판을 구분해 읽습니다. | [폴더](%EB%85%BC%EB%AC%B8)<br>[전체 비교](docs/revision-diffs/paper-3-%EC%97%B4%EB%9E%8C.md) |
-| **[최종 원고](docs/revisions/final.md)** | <a id="layout18-table-4-row-4-field-1"></a>사용자 평점 정보를 기존 상호 작용 그래프와 결합해 추천 순위의 성능을 비교한 당시 10 쪽 투고 원고를 설명하는 단계입니다.<br>현재 9쪽 게재본은 공식 KCI 페이지에서 확인합니다. | [폴더](%EB%85%BC%EB%AC%B8)<br>[전체 비교](docs/revision-diffs/final-%EC%97%B4%EB%9E%8C.md) |
+| **[1차 · 06.17/06.22/06.29 원고 묶음](docs/revisions/paper-1.md) · [English](en/docs/revisions/paper-1.md)** | 06.17·06.22·06.29의 수정본과 영문 원고가 이어진 초기 편집 단계입니다. | [폴더](%EC%9B%90%EA%B3%A0%EB%8B%A8%EA%B3%84/1%EC%B0%A8)<br>[전체 비교](docs/revision-diffs/paper-1-%EC%97%B4%EB%9E%8C.md) |
+| **[2차 원고](docs/revisions/paper-2.md) · [English](en/docs/revisions/paper-2.md)** | <a id="layout18-table-4-row-2-field-1"></a>평가 대상을 네 데이터셋으로 정리하고 평점 임계값·결합 비율과 지표의 예외를 명확히 한 원고 단계입니다. | [폴더](%EB%85%BC%EB%AC%B8)<br>[전체 비교](docs/revision-diffs/paper-2-%EC%97%B4%EB%9E%8C.md) |
+| **[3차 · 사물인터넷학회 양식 원고](docs/revisions/paper-3.md) · [English](en/docs/revisions/paper-3.md)** | 국영문 초록·제목·양식을 정리한 편집 단계이며, 같은 연구의 여러 참고문헌 판을 구분해 읽습니다. | [폴더](%EB%85%BC%EB%AC%B8)<br>[전체 비교](docs/revision-diffs/paper-3-%EC%97%B4%EB%9E%8C.md) |
+| **[최종 원고](docs/revisions/final.md) · [English](en/docs/revisions/final.md)** | <a id="layout18-table-4-row-4-field-1"></a>사용자 평점 정보를 기존 상호 작용 그래프와 결합해 추천 순위의 성능을 비교한 당시 10쪽 투고 원고를 설명하는 단계입니다.<br>현재 9쪽 게재본은 공식 KCI 페이지에서 확인합니다. | [폴더](%EB%85%BC%EB%AC%B8)<br>[전체 비교](docs/revision-diffs/final-%EC%97%B4%EB%9E%8C.md) |
 
 <a id="-프로젝트-소개"></a>
 
@@ -129,7 +129,7 @@ Performance Improvement of Recommendation Systems using User Evaluation Informat
 | **두 그래프 구성** | 전체 상호작용 그래프와 평점 2 또는 5 이상 그래프를 구분합니다. |
 | **그래프 필터링** | 사용자 군집과 이상·고차 저역통과 필터를 적용합니다. |
 | **가중 결합** | 기존 HiGSP 경로와 평점 기반 경로의 예측을 결합합니다. |
-| **추천 지표 비교** | 네 데이터셋의 F1·MRR·NDCG를 K =5·10에서 비교합니다. |
+| **추천 지표 비교** | 네 데이터셋의 F1·MRR·NDCG를 K = 5·10에서 비교합니다. |
 
 ```mermaid
 flowchart LR
@@ -214,7 +214,7 @@ CiaoDVD에서는 K =5의 세 지표 모두 Ratings5가 Ratings2보다 높지만,
 
 위 규모는 원고 5 쪽 표의 표기입니다. 원고는 ML-100K·ML-1M의 학습·시험 자료를 새로 분할했다고 설명하지만, 공개 실행 코드나 분할 목록은 제공하지 않습니다.
 
-F1은 추천 목록의 정밀도·재현율을 함께, MRR은 정답의 순위를, NDCG는 순위에 따른 관련 도를 비교하는 지표입니다. 결과는 모두 K =5·10으로 나누어 읽어 주세요.
+F1은 추천 목록의 정밀도·재현율을 함께, MRR은 정답의 순위를, NDCG는 순위에 따른 관련도를 비교하는 지표입니다. 결과는 모두 K = 5·10으로 나누어 읽어 주세요.
 
 실행시간·메모리 측정, 추가 그래프의 처리 비용과 통계적 유의성 검증은 후속 과제입니다. 그래프 가중치의 영향도 함께 평가할 필요가 있습니다.
 
@@ -287,7 +287,7 @@ F1은 추천 목록의 정밀도·재현율을 함께, MRR은 정답의 순위�
 | **개선의 예외** | Ratings2의 ML-1M MRR @10은 감소합니다.<br>모든 지표가 개선됐다고 일반화하지 않습니다. |
 | **서지** | 권·호·날짜 자리표시자와 공식 게재 확인은 구분합니다. |
 
-[파일 구성·핵심 정의·사용 순서](docs/revisions/paper-1.md) · [이 단계 전체 비교](docs/revision-diffs/paper-1-%EC%97%B4%EB%9E%8C.md)
+[파일 구성·핵심 정의·사용 순서](docs/revisions/paper-1.md) · [English](en/docs/revisions/paper-1.md) · [이 단계 전체 비교](docs/revision-diffs/paper-1-%EC%97%B4%EB%9E%8C.md)
 
 <a id="-2차--평점-임계값과-지표-해석-구체화"></a>
 
@@ -326,7 +326,7 @@ F1은 추천 목록의 정밀도·재현율을 함께, MRR은 정답의 순위�
 | **개선의 예외** | Ratings2의 ML-1M MRR @10은 감소합니다.<br>모든 지표가 개선됐다고 일반화하지 않습니다. |
 | **서지** | 권·호·날짜 자리표시자와 공식 게재 확인은 구분합니다. |
 
-[파일 구성·핵심 정의·사용 순서](docs/revisions/paper-2.md) · [이 단계 전체 비교](docs/revision-diffs/paper-2-%EC%97%B4%EB%9E%8C.md)
+[파일 구성·핵심 정의·사용 순서](docs/revisions/paper-2.md) · [English](en/docs/revisions/paper-2.md) · [이 단계 전체 비교](docs/revision-diffs/paper-2-%EC%97%B4%EB%9E%8C.md)
 
 <a id="-3차--사물인터넷학회-양식과-참고문헌-편집"></a>
 
@@ -365,7 +365,7 @@ F1은 추천 목록의 정밀도·재현율을 함께, MRR은 정답의 순위�
 | **개선의 예외** | Ratings2의 ML-1M MRR @10은 감소합니다.<br>모든 지표가 개선됐다고 일반화하지 않습니다. |
 | **서지** | 권·호·날짜 자리표시자와 공식 게재 확인은 구분합니다. |
 
-[파일 구성·핵심 정의·사용 순서](docs/revisions/paper-3.md) · [이 단계 전체 비교](docs/revision-diffs/paper-3-%EC%97%B4%EB%9E%8C.md)
+[파일 구성·핵심 정의·사용 순서](docs/revisions/paper-3.md) · [English](en/docs/revisions/paper-3.md) · [이 단계 전체 비교](docs/revision-diffs/paper-3-%EC%97%B4%EB%9E%8C.md)
 
 <a id="-최종-원고--사용자-평점을-활용한-추천-성능-비교"></a>
 
@@ -376,7 +376,7 @@ F1은 추천 목록의 정밀도·재현율을 함께, MRR은 정답의 순위�
 
 <a id="최종-원고--사용자-평점을-활용한-추천-성능-비교"></a>
 
-사용자 평점 정보를 기존 상호 작용 그래프와 결합해 추천 순위의 성능을 비교한 당시 10 쪽 투고 원고를 설명하는 단계입니다. 현재 9쪽 게재본은 공식 KCI 페이지에서 확인합니다.
+사용자 평점 정보를 기존 상호 작용 그래프와 결합해 추천 순위의 성능을 비교한 당시 10쪽 투고 원고를 설명하는 단계입니다. 현재 9쪽 게재본은 공식 KCI 페이지에서 확인합니다.
 
 | 구성 | 처리 내용 |
 | :---: | :--- |
@@ -404,7 +404,7 @@ F1은 추천 목록의 정밀도·재현율을 함께, MRR은 정답의 순위�
 | **개선의 예외** | Ratings2의 ML-1M MRR @10은 감소합니다.<br>모든 지표가 개선됐다고 일반화하지 않습니다. |
 | **서지** | 권·호·날짜 자리표시자와 공식 게재 확인은 구분합니다. |
 
-[파일 구성·핵심 정의·사용 순서](docs/revisions/final.md) · [이 단계 전체 비교](docs/revision-diffs/final-%EC%97%B4%EB%9E%8C.md)
+[파일 구성·핵심 정의·사용 순서](docs/revisions/final.md) · [English](en/docs/revisions/final.md) · [이 단계 전체 비교](docs/revision-diffs/final-%EC%97%B4%EB%9E%8C.md)
 
 [차수별 안내 변경](docs/changes/2026-11-03-%EC%B0%A8%EC%88%98%EB%B3%84%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%95%88%EB%82%B4.md)
 

@@ -111,10 +111,10 @@ It describes the recommendation-graph construction and dataset-specific comparis
 
 | Revision or stage | Main content | Materials and comparison with the previous version |
 | :--- | :--- | :--- |
-| [Revision 1 · 06.17/06.22/06.29 manuscript set (Korean source)](../docs/revisions/paper-1.md) | The early editing stage covering the 06.17·06.22·06.29 revisions and an English manuscript. | [Folder](../%EC%9B%90%EA%B3%A0%EB%8B%A8%EA%B3%84/1%EC%B0%A8)<br>[Full comparison (Korean source)](../docs/revision-diffs/paper-1-%EC%97%B4%EB%9E%8C.md) |
-| **[Revision 2 manuscript (Korean source)](../docs/revisions/paper-2.md)** | <a id="layout18-table-4-row-2-field-1"></a>This stage organizes evaluation around four datasets and clarifies rating thresholds, combination ratios, and metric exceptions. | [Folder](../%EB%85%BC%EB%AC%B8)<br>[Full comparison (Korean source)](../docs/revision-diffs/paper-2-%EC%97%B4%EB%9E%8C.md) |
-| [Revision 3 · Institute-of-Internet-of-Things format (Korean source)](../docs/revisions/paper-3.md) | An editing stage for Korean/English abstracts, titles, and formatting; distinguish the different reference-list versions of the same study. | [Folder](../%EB%85%BC%EB%AC%B8)<br>[Full comparison (Korean source)](../docs/revision-diffs/paper-3-%EC%97%B4%EB%9E%8C.md) |
-| **[Final manuscript (Korean source)](../docs/revisions/final.md)** | <a id="layout18-table-4-row-4-field-1"></a>This stage describes the then-current 10-page submission manuscript comparing recommendation rankings by combining user ratings with the original interaction graph.<br>The current 9-page published version is on the official KCI page. | [Folder](../%EB%85%BC%EB%AC%B8)<br>[Full comparison (Korean source)](../docs/revision-diffs/final-%EC%97%B4%EB%9E%8C.md) |
+| [Revision 1 · 06.17/06.22/06.29 manuscript set](docs/revisions/paper-1.md) · [한국어](../docs/revisions/paper-1.md) | The early editing stage covering the 06.17·06.22·06.29 revisions and an English manuscript. | [Folder](../%EC%9B%90%EA%B3%A0%EB%8B%A8%EA%B3%84/1%EC%B0%A8)<br>[Full comparison (Korean source)](../docs/revision-diffs/paper-1-%EC%97%B4%EB%9E%8C.md) |
+| **[Revision 2 manuscript](docs/revisions/paper-2.md) · [한국어](../docs/revisions/paper-2.md)** | <a id="layout18-table-4-row-2-field-1"></a>This stage organizes evaluation around four datasets and clarifies rating thresholds, combination ratios, and metric exceptions. | [Folder](../%EB%85%BC%EB%AC%B8)<br>[Full comparison (Korean source)](../docs/revision-diffs/paper-2-%EC%97%B4%EB%9E%8C.md) |
+| [Revision 3 · Institute-of-Internet-of-Things format](docs/revisions/paper-3.md) · [한국어](../docs/revisions/paper-3.md) | An editing stage for Korean/English abstracts, titles, and formatting; distinguish the different reference-list versions of the same study. | [Folder](../%EB%85%BC%EB%AC%B8)<br>[Full comparison (Korean source)](../docs/revision-diffs/paper-3-%EC%97%B4%EB%9E%8C.md) |
+| **[Final manuscript](docs/revisions/final.md) · [한국어](../docs/revisions/final.md)** | <a id="layout18-table-4-row-4-field-1"></a>This stage describes the then-current 10-page submission manuscript comparing recommendation rankings by combining user ratings with the original interaction graph.<br>The current 9-page published version is on the official KCI page. | [Folder](../%EB%85%BC%EB%AC%B8)<br>[Full comparison (Korean source)](../docs/revision-diffs/final-%EC%97%B4%EB%9E%8C.md) |
 
 <a id="-프로젝트-소개"></a>
 
@@ -129,7 +129,7 @@ The research manuscript was prepared in the **사물인터넷융복합논문지*
 | **Two graphs** | Distinguish the complete interaction graph from graphs retaining ratings of at least 2 or 5. |
 | **Graph filtering** | Apply user clustering and ideal/high-order low-pass filters. |
 | **Weighted combination** | Combine predictions from the original HiGSP workflow and the rating-based workflow. |
-| **Recommendation metrics** | Compare F1, MRR, and NDCG across four datasets at K =5·10. |
+| **Recommendation metrics** | Compare F1, MRR, and NDCG across four datasets at K = 5·10. |
 
 ```mermaid
 flowchart LR
@@ -232,7 +232,7 @@ It describes resplitting ML-100K/ML-1M training and test data but provides no pu
 
 F1 combines recommendation-list precision and recall; MRR assesses the rank of a correct item; NDCG evaluates relevance by rank.
 
-Read all results separately at K =5·10.
+Read all results separately at K = 5·10.
 
 Runtime/memory measurements, additional-graph processing cost, and statistical-significance testing remain future work.
 
@@ -311,7 +311,7 @@ They do not establish equally improved recommendation quality for every user or 
 | **Improvement exception** | Ratings2 decreases ML-1M MRR @10.<br>Do not generalize that all metrics improve. |
 | **Bibliography** | Distinguish volume/issue/date placeholders from official publication confirmation. |
 
-[Files, key definitions, and reading order (Korean source)](../docs/revisions/paper-1.md) · [Full comparison for this stage (Korean source)](../docs/revision-diffs/paper-1-%EC%97%B4%EB%9E%8C.md)
+[Files, key definitions, and reading order](docs/revisions/paper-1.md) · [한국어](../docs/revisions/paper-1.md) · [Full comparison for this stage (Korean source)](../docs/revision-diffs/paper-1-%EC%97%B4%EB%9E%8C.md)
 
 <a id="-2차--평점-임계값과-지표-해석-구체화"></a>
 
@@ -354,7 +354,7 @@ They do not establish equally improved recommendation quality for every user or 
 | **Improvement exception** | Ratings2 decreases ML-1M MRR @10.<br>Do not generalize that all metrics improve. |
 | **Bibliography** | Distinguish volume/issue/date placeholders from official publication confirmation. |
 
-[Files, key definitions, and reading order (Korean source)](../docs/revisions/paper-2.md) · [Full comparison for this stage (Korean source)](../docs/revision-diffs/paper-2-%EC%97%B4%EB%9E%8C.md)
+[Files, key definitions, and reading order](docs/revisions/paper-2.md) · [한국어](../docs/revisions/paper-2.md) · [Full comparison for this stage (Korean source)](../docs/revision-diffs/paper-2-%EC%97%B4%EB%9E%8C.md)
 
 <a id="-3차--사물인터넷학회-양식과-참고문헌-편집"></a>
 
@@ -397,7 +397,7 @@ They do not establish equally improved recommendation quality for every user or 
 | **Improvement exception** | Ratings2 decreases ML-1M MRR @10.<br>Do not generalize that all metrics improve. |
 | **Bibliography** | Distinguish volume/issue/date placeholders from official publication confirmation. |
 
-[Files, key definitions, and reading order (Korean source)](../docs/revisions/paper-3.md) · [Full comparison for this stage (Korean source)](../docs/revision-diffs/paper-3-%EC%97%B4%EB%9E%8C.md)
+[Files, key definitions, and reading order](docs/revisions/paper-3.md) · [한국어](../docs/revisions/paper-3.md) · [Full comparison for this stage (Korean source)](../docs/revision-diffs/paper-3-%EC%97%B4%EB%9E%8C.md)
 
 <a id="-최종-원고--사용자-평점을-활용한-추천-성능-비교"></a>
 
@@ -442,7 +442,7 @@ They do not establish equally improved recommendation quality for every user or 
 | **Improvement exception** | Ratings2 decreases ML-1M MRR @10.<br>Do not generalize that all metrics improve. |
 | **Bibliography** | Distinguish volume/issue/date placeholders from official publication confirmation. |
 
-[Files, key definitions, and reading order (Korean source)](../docs/revisions/final.md) · [Full comparison for this stage (Korean source)](../docs/revision-diffs/final-%EC%97%B4%EB%9E%8C.md)
+[Files, key definitions, and reading order](docs/revisions/final.md) · [한국어](../docs/revisions/final.md) · [Full comparison for this stage (Korean source)](../docs/revision-diffs/final-%EC%97%B4%EB%9E%8C.md)
 
 [Changes to the revision guides (Korean source)](../docs/changes/2026-11-03-%EC%B0%A8%EC%88%98%EB%B3%84%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%95%88%EB%82%B4.md)
 

@@ -7,6 +7,8 @@
 
 # 최종 원고
 
+[최종 투고 원고의 읽기 수준](../../docs/revisions/final.md) · [English reading guide](../../en/docs/revisions/final.md)
+
 <!-- reading-levels17:start -->
 <details>
 <summary><strong>읽기 수준 선택</strong></summary>
@@ -34,7 +36,7 @@
 과거 차수의 파일 구성도·해시·쪽 수는 해당 투고 자료의 이력으로 읽어 주세요.
 <!-- reading-levels17:end -->
 
-사용자 평점 정보를 기존 상호 작용 그래프와 결합해 추천 순위의 성능을 비교한 당시 10 쪽 투고 원고를 설명하는 단계입니다.  
+사용자 평점 정보를 기존 상호 작용 그래프와 결합해 추천 순위의 성능을 비교한 당시 10쪽 투고 원고를 설명하는 단계입니다.<br>
 현재 9쪽 게재본은 공식 KCI 페이지에서 확인합니다.
 
 [목적·구성·사용법·결과의 상세 안내](../revisions/final.md) · [프로젝트](../../README.md) · [전체 차수](../REVISION_INDEX.md)

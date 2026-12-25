@@ -22,7 +22,7 @@
 | **[LEVEL 4 · Advanced](#user-content-reading-level-4)** | 구현·설계·실패 처리 |
 | **[LEVEL 5 · Expert](#user-content-reading-level-5)** | 근거·프로토콜·한계 검토 |
 
-**논문 읽기:** 김희찬·곽윤석·김남기의 논문은 사물인터넷융복합논문지 12(5), 25 –33쪽, 2026.10에 게재되었습니다.
+**논문 읽기:** 김희찬·곽윤석·김남기의 논문은 사물인터넷융복합논문지 12(5), 25–33쪽, 2026년 10월에 게재되었습니다.
 
 전체 9쪽 게재본은 [공식 KCI 페이지](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306)에서 읽을 수 있습니다.
 

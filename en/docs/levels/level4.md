@@ -14,6 +14,10 @@ Check how graph normalization affects scores.
 
 [Full project guide](../../README.md) · [Korean level 4](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md)
 
+## Keep the threshold and the weights together
+
+The documented default baseline-to-proposed score mix is 5:5. The Ratings5 manuscript records 7:3 for ML-Latest-Small and 8:2 for ML-1M. Keep the dataset, threshold, score mix and cutoff together when comparing results. The Revision 2 experiment record gives Ratings2 ML-1M MRR@10 as 0.5601, compared with 0.5603 for HiGSP.
+
 ## Stages at this reading level
 
 - [Revision 1 · Early manuscript sequence](../revisions/paper-1.md#user-content-reading-level-4)

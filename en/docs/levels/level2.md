@@ -10,9 +10,19 @@
 
 **The graph links users and items.**
 
-Rating information changes the weight given to interactions during filtering.
+Rating thresholds select edges for a second graph. The two filters contribute separate scores.
 
 [Full project guide](../../README.md) · [Korean level 2](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md)
+
+## From two graphs to one ranking
+
+| Input | Role in ranking |
+| --- | --- |
+| Interaction graph | Represents the recorded user–item interactions. |
+| Rating-threshold graph | Retains interactions that satisfy the chosen threshold, 2 in Ratings2 or 5 in Ratings5. |
+| Combined score | Weights the outputs of the two filters before ranking candidate items. |
+
+The threshold changes which interactions appear in the rating graph. The combination weight controls how much its filtered score contributes.
 
 ## Stages at this reading level
 

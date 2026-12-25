@@ -16,6 +16,10 @@ Choose one user and follow the candidate items from the interaction history to t
 
 </div>
 
+## Read the ranking results by dataset and cutoff
+
+Compare ML-100K, ML-Latest-Small, ML-1M and CiaoDVD at K = 5 and 10. F1 combines precision and recall, MRR reflects where the first relevant recommendation appears, and NDCG gives higher-ranked relevant items more weight. Across 24 dataset–metric–cutoff combinations, the published KCI abstract reports improvements over HiGSP in 23 for Ratings2 and 24 for Ratings5. Each comparison uses one dataset, one metric and one cutoff. The improvement count alone does not give the size or statistical significance of the changes.
+
 ## Stages at this reading level
 
 - [Revision 1 · Early manuscript sequence](../revisions/paper-1.md#user-content-reading-level-3)

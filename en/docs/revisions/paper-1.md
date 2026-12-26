@@ -4,7 +4,7 @@
 
 [1 Beginner](#user-content-reading-level-1) · [2 Explorer](#user-content-reading-level-2) · [3 Practitioner](#user-content-reading-level-3) · [4 Advanced](#user-content-reading-level-4) · [5 Expert](#user-content-reading-level-5)
 
-<a id="reading-level-1"></a>
+<div id="reading-level-1"></div>
 
 ## LEVEL 1 · Beginner
 
@@ -12,7 +12,7 @@ Three dated drafts and an English manuscript show how the same recommendation st
 
 [Same level in Korean](../../../docs/revisions/paper-1.md#user-content-reading-level-1) · [Next stage](paper-2.md#user-content-reading-level-1)
 
-<a id="reading-level-2"></a>
+<div id="reading-level-2"></div>
 
 ## LEVEL 2 · Explorer
 
@@ -20,7 +20,7 @@ Read the June 17, June 22 and June 29 drafts in order. Follow the explanation of
 
 [Same level in Korean](../../../docs/revisions/paper-1.md#user-content-reading-level-2) · [Next stage](paper-2.md#user-content-reading-level-2)
 
-<a id="reading-level-3"></a>
+<div id="reading-level-3"></div>
 
 ## LEVEL 3 · Practitioner
 
@@ -28,7 +28,7 @@ Compare the dated draft descriptions and their revision notes before using this 
 
 [Same level in Korean](../../../docs/revisions/paper-1.md#user-content-reading-level-3) · [Next stage](paper-2.md#user-content-reading-level-3)
 
-<a id="reading-level-4"></a>
+<div id="reading-level-4"></div>
 
 ## LEVEL 4 · Advanced
 
@@ -36,7 +36,7 @@ The edit history documents changes in how the study is presented. Use the report
 
 [Same level in Korean](../../../docs/revisions/paper-1.md#user-content-reading-level-4) · [Next stage](paper-2.md#user-content-reading-level-4)
 
-<a id="reading-level-5"></a>
+<div id="reading-level-5"></div>
 
 ## LEVEL 5 · Expert
 

@@ -18,7 +18,7 @@ Choose one user and follow the candidate items from the interaction history to t
 
 ## Read the ranking results by dataset and cutoff
 
-Compare ML-100K, ML-Latest-Small, ML-1M and CiaoDVD at K = 5 and 10. F1 combines precision and recall, MRR reflects where the first relevant recommendation appears, and NDCG gives higher-ranked relevant items more weight. Across 24 dataset–metric–cutoff combinations, the published KCI abstract reports improvements over HiGSP in 23 for Ratings2 and 24 for Ratings5. Each comparison uses one dataset, one metric and one cutoff. The improvement count alone does not give the size or statistical significance of the changes.
+Compare ML-100K, ML-Latest-Small, ML-1M and CiaoDVD at K = 5 and 10. F1 combines precision and recall, MRR reflects where the first relevant recommendation appears, and NDCG gives higher-ranked relevant items more weight. Across 24 dataset–metric–cutoff combinations, the published KCI abstract reports improvements over HiGSP in 23 for Ratings2 and 24 for Ratings5. Each comparison uses one dataset, one metric and one cutoff. The improvement count alone does not give the size or statistical significance of the changes. In the CiaoDVD comparison at K = 5, MRR rises from 0.0133 to 0.0155. The absolute gain is 0.0022, or a 16.54% relative increase based on the displayed scores.
 
 ## Stages at this reading level
 

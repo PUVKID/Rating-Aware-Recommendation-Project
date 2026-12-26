@@ -32,7 +32,13 @@ The manuscript reports improvements over HiGSP in 23 of 24 Ratings2 comparisons 
 
 ## LEVEL 4 · Advanced
 
-Keep the small decline for Ratings2 ML-1M MRR at K = 10 visible and compare thresholds alongside dataset-specific weighting choices.
+The CiaoDVD comparison illustrates the difference between an absolute score change and a relative increase.
+
+| Evaluation | Before | After | Absolute change | Relative change |
+| --- | ---: | ---: | ---: | ---: |
+| CiaoDVD MRR at K = 5 | 0.0133 | 0.0155 | +0.0022 | +16.54% |
+
+Compare this result with the Ratings2 ML-1M MRR decline at K = 10 and check the dataset-specific weights when drawing conclusions.
 
 [Same level in Korean](../../../docs/revisions/final.md#user-content-reading-level-4) · [Previous stage](paper-3.md#user-content-reading-level-4)
 

@@ -32,7 +32,9 @@ Compare the dated draft descriptions and their revision notes before using this 
 
 ## LEVEL 4 · Advanced
 
-The edit history documents changes in how the study is presented. Use the reported experiment tables as the source for performance claims.
+The comparison notes give CiaoDVD MRR at K = 5 as 0.0133 before and 0.0155 after the change. The absolute gain is 0.0022 and the relative increase is 16.54% for that dataset, metric and cutoff.
+
+Use the reported experiment tables to distinguish this comparison from edits to the early drafts.
 
 [Same level in Korean](../../../docs/revisions/paper-1.md#user-content-reading-level-4) · [Next stage](paper-2.md#user-content-reading-level-4)
 

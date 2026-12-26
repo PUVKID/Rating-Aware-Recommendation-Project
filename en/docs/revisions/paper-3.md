@@ -34,6 +34,8 @@ Use Revision 2 to check experimental settings, then compare which title, abstrac
 
 The reference-list variants document the editing of the same study.
 
+The comparison notes give CiaoDVD MRR at K = 5 as 0.0133 before and 0.0155 after the change. The absolute gain is 0.0022 and the relative increase is 16.54% for that dataset, metric and cutoff.
+
 [Same level in Korean](../../../docs/revisions/paper-3.md#user-content-reading-level-4) · [Previous stage](paper-2.md#user-content-reading-level-4) · [Next stage](final.md#user-content-reading-level-4)
 
 <div id="reading-level-5"></div>

@@ -213,7 +213,7 @@ The manuscript reports improvements for Ratings2 in 23 of 24 dataset/metric comb
 
 Ratings5 reportedly improves all 24 combinations.
 
-CiaoDVD MRR @5 increases from 0.0133 →0.0155, a relative improvement of 16.54%.
+CiaoDVD MRR at K = 5 rises from 0.0133 to 0.0155, an absolute gain of 0.0022 and a relative increase of 16.54%.
 
 For CiaoDVD, Ratings5 exceeds Ratings2 on all three metrics at K =5, whereas Ratings2 is higher at K =10.
 

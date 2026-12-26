@@ -40,6 +40,8 @@ The default baseline-to-proposed score mix is 5:5. In Ratings5, the manuscript r
 
 ## LEVEL 5 · Expert
 
-Ratings2 ML-1M MRR at K = 10 drops from 0.5603 to 0.5601. CiaoDVD also shows that the better threshold can depend on the cutoff and metric.
+Ratings2 ML-1M MRR at K = 10 drops from 0.5603 to 0.5601. The stronger threshold depends on the cutoff and metric.
+
+The comparison notes give CiaoDVD MRR at K = 5 as 0.0133 before and 0.0155 after the change. The absolute gain is 0.0022 and the relative increase is 16.54% for that dataset, metric and cutoff.
 
 [Same level in Korean](../../../docs/revisions/paper-2.md#user-content-reading-level-5) · [Previous stage](paper-1.md#user-content-reading-level-5) · [Next stage](paper-3.md#user-content-reading-level-5)

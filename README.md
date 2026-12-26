@@ -37,7 +37,7 @@
 
 **논문 읽기:** 김희찬·곽윤석·김남기의 논문은 사물인터넷융복합논문지 12(5), 25–33쪽, 2026년 10월에 게재되었습니다.
 
-9쪽 게재본의 서지정보와 초록은 [공식 KCI 페이지](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306)에서 확인할 수 있습니다. 상세 화면에 PDF 다운로드 버튼이 표시됩니다.
+9쪽 게재본의 서지정보와 초록은 [공식 KCI 페이지](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306)에서 확인할 수 있습니다. [KoreaScience 게재 정보](https://koreascience.kr/article/JAKO202632254063757.page?lang=ko)에서도 같은 논문의 서지와 초록을 확인할 수 있습니다.
 
 표지의 DOI는 10.20465/KIOTS.2026.12.5.025이며 온라인 읽기는 KCI로 안내합니다.
 

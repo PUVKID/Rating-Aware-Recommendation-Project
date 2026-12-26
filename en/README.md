@@ -37,7 +37,7 @@ This study produces recommendation rankings using graph filters that incorporate
 
 **Read the published paper:** The paper by 김희찬·곽윤석·김남기 was published in 사물인터넷융복합논문지 12(5), pages 25–33, 2026.10.
 
-The [official KCI page](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306) lists the publication details and abstract for the nine-page article. PDF access follows KCI’s terms.
+The [official KCI page](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306) lists the publication details and abstract for the nine-page article. The [KoreaScience article record](https://koreascience.kr/article/JAKO202632254063757.page?lang=en) provides another route to the publication details and abstract.
 
 The cover gives DOI 10.20465/KIOTS.2026.12.5.025; KCI is the reading link.
 

@@ -230,7 +230,7 @@ These sizes follow the table on page 5 of the manuscript.
 
 It describes resplitting ML-100K/ML-1M training and test data but provides no public execution code or split lists.
 
-F1 combines recommendation-list precision and recall; MRR assesses the rank of a correct item; NDCG evaluates relevance by rank.
+Compare the top 5 and top 10 results using the relevance criterion defined for each evaluation. F1 is the harmonic mean of precision and recall. MRR averages each user’s reciprocal rank of the first relevant item. In the usual definition of MRR@K, a user with no relevant item in the top K contributes zero. NDCG sums rank-discounted relevance scores and divides by the sum for an ideal ranking.
 
 Read all results separately at K = 5·10.
 
@@ -287,14 +287,14 @@ The early editing stage covering the 06.17·06.22·06.29 revisions and an Englis
 | <a id="layout18-table-9-row-2"></a> Editing changes | Compare how Korean/English wording and graph-filter descriptions change between stages. |
 | <a id="layout18-table-9-row-3"></a> Rating graphs | Construct Ratings2/Ratings5 using rating information at thresholds of at least 2/5. |
 | <a id="layout18-table-9-row-4"></a> Dual workflows | Combine the original complete-interaction workflow with the rating-information workflow. |
-| <a id="layout18-table-9-row-5"></a> Evaluation metrics | Read F1, MRR, and NDCG separately for K5·10 and each dataset. |
+| <a id="layout18-table-9-row-5"></a> Evaluation metrics | Read F1, MRR, and NDCG at each cutoff (top 5 and top 10) for each dataset. |
 | <a id="layout18-table-9-row-6"></a> Default combination | Check the default 5:5 ratio and dataset-specific Ratings5 exceptions against the tables. |
 
 | Input or condition | Description |
 | :--- | :--- |
 | **Datasets** | ML-100K·ML-Latest-Small·ML-1M·CiaoDVD |
 | **Rating threshold** | 2 or 5 |
-| **Evaluation** | F1·MRR·NDCG, K5·10 |
+| **Evaluation** | F1·MRR·NDCG, K = 5 or 10 |
 | **Default weight** | HiGSP:proposed workflow 5:5·some Ratings5 exceptions |
 
 The final manuscript reports improvement over HiGSP in 23 of 24 Ratings2 combinations and all 24 Ratings5 combinations.
@@ -330,14 +330,14 @@ This stage organizes evaluation around four datasets and clarifies rating thresh
 | **Explicit exceptions** | Clarify the ML-1M MRR @10 decrease and the high-order-filter description. |
 | **Rating graphs** | Construct Ratings2/Ratings5 using rating information at thresholds of at least 2/5. |
 | **Dual workflows** | Combine the original complete-interaction workflow with the rating-information workflow. |
-| **Evaluation metrics** | Read F1, MRR, and NDCG separately for K5·10 and each dataset. |
+| **Evaluation metrics** | Read F1, MRR, and NDCG at each cutoff (top 5 and top 10) for each dataset. |
 | **Default combination** | Check the default 5:5 ratio and dataset-specific Ratings5 exceptions against the tables. |
 
 | Input or condition | Description |
 | :--- | :--- |
 | **Datasets** | ML-100K·ML-Latest-Small·ML-1M·CiaoDVD |
 | **Rating threshold** | 2 or 5 |
-| **Evaluation** | F1·MRR·NDCG, K5·10 |
+| **Evaluation** | F1·MRR·NDCG, K = 5 or 10 |
 | **Default weight** | HiGSP:proposed workflow 5:5·some Ratings5 exceptions |
 
 The final manuscript reports improvement over HiGSP in 23 of 24 Ratings2 combinations and all 24 Ratings5 combinations.
@@ -373,14 +373,14 @@ An editing stage for Korean/English abstracts, titles, and formatting; distingui
 | <a id="layout18-table-15-row-2"></a> Version identity | 12.hwp differs from the final manuscript in its reference editing.<br>Do not force it to match a similarly named PDF. |
 | <a id="layout18-table-15-row-3"></a> Rating graphs | Construct Ratings2/Ratings5 using rating information at thresholds of at least 2/5. |
 | <a id="layout18-table-15-row-4"></a> Dual workflows | Combine the original complete-interaction workflow with the rating-information workflow. |
-| <a id="layout18-table-15-row-5"></a> Evaluation metrics | Read F1, MRR, and NDCG separately for K5·10 and each dataset. |
+| <a id="layout18-table-15-row-5"></a> Evaluation metrics | Read F1, MRR, and NDCG at each cutoff (top 5 and top 10) for each dataset. |
 | <a id="layout18-table-15-row-6"></a> Default combination | Check the default 5:5 ratio and dataset-specific Ratings5 exceptions against the tables. |
 
 | Input or condition | Description |
 | :--- | :--- |
 | **Datasets** | ML-100K·ML-Latest-Small·ML-1M·CiaoDVD |
 | **Rating threshold** | 2 or 5 |
-| **Evaluation** | F1·MRR·NDCG, K5·10 |
+| **Evaluation** | F1·MRR·NDCG, K = 5 or 10 |
 | **Default weight** | HiGSP:proposed workflow 5:5·some Ratings5 exceptions |
 
 The final manuscript reports improvement over HiGSP in 23 of 24 Ratings2 combinations and all 24 Ratings5 combinations.
@@ -418,14 +418,14 @@ The current 9-page published version is on the official KCI page.
 | <a id="layout18-table-18-row-2"></a> Reported results | Of 24 combinations from four datasets × two K values × three metrics, Ratings2 reportedly improves 23 and Ratings5 improves 24. |
 | <a id="layout18-table-18-row-3"></a> Rating graphs | Construct Ratings2/Ratings5 using rating information at thresholds of at least 2/5. |
 | <a id="layout18-table-18-row-4"></a> Dual workflows | Combine the original complete-interaction workflow with the rating-information workflow. |
-| <a id="layout18-table-18-row-5"></a> Evaluation metrics | Read F1, MRR, and NDCG separately for K5·10 and each dataset. |
+| <a id="layout18-table-18-row-5"></a> Evaluation metrics | Read F1, MRR, and NDCG at each cutoff (top 5 and top 10) for each dataset. |
 | <a id="layout18-table-18-row-6"></a> Default combination | Check the default 5:5 ratio and dataset-specific Ratings5 exceptions against the tables. |
 
 | Input or condition | Description |
 | :--- | :--- |
 | **Datasets** | ML-100K·ML-Latest-Small·ML-1M·CiaoDVD |
 | **Rating threshold** | 2 or 5 |
-| **Evaluation** | F1·MRR·NDCG, K5·10 |
+| **Evaluation** | F1·MRR·NDCG, K = 5 or 10 |
 | **Default weight** | HiGSP:proposed workflow 5:5·some Ratings5 exceptions |
 
 The final manuscript reports improvement over HiGSP in 23 of 24 Ratings2 combinations and all 24 Ratings5 combinations.

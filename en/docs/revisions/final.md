@@ -16,7 +16,7 @@ The study combines two recommendation scores to rank candidate items, using user
 
 ## LEVEL 2 · Explorer
 
-F1 combines precision and recall, MRR reflects the reciprocal rank of the first relevant item, and NDCG weights relevance by position. Results are reported at K = 5 and 10.
+F1 is the harmonic mean of precision and recall. MRR averages the reciprocal rank of the first relevant item. NDCG discounts relevance at lower ranks and normalizes against an ideal ranking. Results are reported for the top 5 and top 10 recommendations.
 
 [Same level in Korean](../../../docs/revisions/final.md#user-content-reading-level-2) · [Previous · Revision 3 journal-format editing](paper-3.md#user-content-reading-level-2)
 

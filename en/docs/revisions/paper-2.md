@@ -10,7 +10,7 @@
 
 This revision explains how using ratings in a second graph changes which items a recommendation list puts near the top.
 
-[Same level in Korean](../../../docs/revisions/paper-2.md#user-content-reading-level-1) · [Previous stage](paper-1.md#user-content-reading-level-1) · [Next stage](paper-3.md#user-content-reading-level-1)
+[Same level in Korean](../../../docs/revisions/paper-2.md#user-content-reading-level-1) · [Previous · Revision 1 early drafts](paper-1.md#user-content-reading-level-1) · [Next · Revision 3 journal-format editing](paper-3.md#user-content-reading-level-1)
 
 <div id="reading-level-2"></div>
 
@@ -18,7 +18,7 @@ This revision explains how using ratings in a second graph changes which items a
 
 The two graph paths produce scores that are combined before ranking items. Ratings2 and Ratings5 denote rating thresholds of 2 and 5.
 
-[Same level in Korean](../../../docs/revisions/paper-2.md#user-content-reading-level-2) · [Previous stage](paper-1.md#user-content-reading-level-2) · [Next stage](paper-3.md#user-content-reading-level-2)
+[Same level in Korean](../../../docs/revisions/paper-2.md#user-content-reading-level-2) · [Previous · Revision 1 early drafts](paper-1.md#user-content-reading-level-2) · [Next · Revision 3 journal-format editing](paper-3.md#user-content-reading-level-2)
 
 <div id="reading-level-3"></div>
 
@@ -26,7 +26,7 @@ The two graph paths produce scores that are combined before ranking items. Ratin
 
 Compare F1, MRR and NDCG at K = 5 and 10 for ML-100K, ML-Latest-Small, ML-1M and CiaoDVD. These are ranking evaluations.
 
-[Same level in Korean](../../../docs/revisions/paper-2.md#user-content-reading-level-3) · [Previous stage](paper-1.md#user-content-reading-level-3) · [Next stage](paper-3.md#user-content-reading-level-3)
+[Same level in Korean](../../../docs/revisions/paper-2.md#user-content-reading-level-3) · [Previous · Revision 1 early drafts](paper-1.md#user-content-reading-level-3) · [Next · Revision 3 journal-format editing](paper-3.md#user-content-reading-level-3)
 
 <div id="reading-level-4"></div>
 
@@ -34,7 +34,7 @@ Compare F1, MRR and NDCG at K = 5 and 10 for ML-100K, ML-Latest-Small, ML-1M and
 
 The default baseline-to-proposed score mix is 5:5. In Ratings5, the manuscript records 7:3 for ML-Latest-Small and 8:2 for ML-1M. Compare the threshold and the weights together.
 
-[Same level in Korean](../../../docs/revisions/paper-2.md#user-content-reading-level-4) · [Previous stage](paper-1.md#user-content-reading-level-4) · [Next stage](paper-3.md#user-content-reading-level-4)
+[Same level in Korean](../../../docs/revisions/paper-2.md#user-content-reading-level-4) · [Previous · Revision 1 early drafts](paper-1.md#user-content-reading-level-4) · [Next · Revision 3 journal-format editing](paper-3.md#user-content-reading-level-4)
 
 <div id="reading-level-5"></div>
 
@@ -44,4 +44,4 @@ Ratings2 ML-1M MRR at K = 10 drops from 0.5603 to 0.5601. The stronger threshold
 
 The comparison notes give CiaoDVD MRR at K = 5 as 0.0133 before and 0.0155 after the change. The absolute gain is 0.0022 and the relative increase is 16.54% for that dataset, metric and cutoff.
 
-[Same level in Korean](../../../docs/revisions/paper-2.md#user-content-reading-level-5) · [Previous stage](paper-1.md#user-content-reading-level-5) · [Next stage](paper-3.md#user-content-reading-level-5)
+[Same level in Korean](../../../docs/revisions/paper-2.md#user-content-reading-level-5) · [Previous · Revision 1 early drafts](paper-1.md#user-content-reading-level-5) · [Next · Revision 3 journal-format editing](paper-3.md#user-content-reading-level-5)

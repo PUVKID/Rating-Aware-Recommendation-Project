@@ -38,7 +38,7 @@
 
 ## 레벨 1 · 입문
 
-[English · same level](../../en/docs/revisions/paper-2.md#user-content-reading-level-1)
+[English · same level](../../en/docs/revisions/paper-2.md#user-content-reading-level-1) · [이전 · 1차 초기 원고](paper-1.md#user-content-reading-level-1) · [다음 · 3차 학술지 양식 편집](paper-3.md#user-content-reading-level-1)
 
 [이 수준의 프로젝트 전체 안내](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md) · [같은 수준 프로필](https://github.com/PUVKID/PUVKID/blob/main/docs/읽기안내/레벨1.md)
 
@@ -140,7 +140,7 @@ Ratings2는 24개 비교 중 23개, Ratings5는 24개 모두 향상을 보고합
 
 ## 레벨 2 · 초급
 
-[English · same level](../../en/docs/revisions/paper-2.md#user-content-reading-level-2)
+[English · same level](../../en/docs/revisions/paper-2.md#user-content-reading-level-2) · [이전 · 1차 초기 원고](paper-1.md#user-content-reading-level-2) · [다음 · 3차 학술지 양식 편집](paper-3.md#user-content-reading-level-2)
 
 [이 수준의 프로젝트 전체 안내](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md) · [같은 수준 프로필](https://github.com/PUVKID/PUVKID/blob/main/docs/읽기안내/레벨2.md)
 
@@ -244,7 +244,7 @@ MRR·F1·NDCG는 다른 평가이므로 일부 개선만으로 전부 우수하�
 
 ## 레벨 3 · 중급
 
-[English · same level](../../en/docs/revisions/paper-2.md#user-content-reading-level-3)
+[English · same level](../../en/docs/revisions/paper-2.md#user-content-reading-level-3) · [이전 · 1차 초기 원고](paper-1.md#user-content-reading-level-3) · [다음 · 3차 학술지 양식 편집](paper-3.md#user-content-reading-level-3)
 
 [이 수준의 프로젝트 전체 안내](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md) · [같은 수준 프로필](https://github.com/PUVKID/PUVKID/blob/main/docs/읽기안내/레벨3.md)
 
@@ -346,7 +346,7 @@ ML-100K·ML-Latest-Small·ML-1M·CiaoDVD의 자료 조건을 확인합니다. Ra
 
 ## 레벨 4 · 고급
 
-[English · same level](../../en/docs/revisions/paper-2.md#user-content-reading-level-4)
+[English · same level](../../en/docs/revisions/paper-2.md#user-content-reading-level-4) · [이전 · 1차 초기 원고](paper-1.md#user-content-reading-level-4) · [다음 · 3차 학술지 양식 편집](paper-3.md#user-content-reading-level-4)
 
 [이 수준의 프로젝트 전체 안내](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md) · [같은 수준 프로필](https://github.com/PUVKID/PUVKID/blob/main/docs/읽기안내/레벨4.md)
 
@@ -448,7 +448,7 @@ Ratings2의 ML-1M 열화와 작은 개선을 유지합니다. CiaoDVD는 K5에�
 
 ## 레벨 5 · 전문가
 
-[English · same level](../../en/docs/revisions/paper-2.md#user-content-reading-level-5)
+[English · same level](../../en/docs/revisions/paper-2.md#user-content-reading-level-5) · [이전 · 1차 초기 원고](paper-1.md#user-content-reading-level-5) · [다음 · 3차 학술지 양식 편집](paper-3.md#user-content-reading-level-5)
 
 [전문가 수준 프로젝트 안내](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md) · [같은 수준 프로필](https://github.com/PUVKID/PUVKID/blob/main/docs/읽기안내/레벨5.md)
 

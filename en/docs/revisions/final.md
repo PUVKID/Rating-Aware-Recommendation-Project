@@ -10,7 +10,7 @@
 
 The study combines two recommendation scores to rank candidate items, using user ratings as extra information.
 
-[Same level in Korean](../../../docs/revisions/final.md#user-content-reading-level-1) · [Previous stage](paper-3.md#user-content-reading-level-1)
+[Same level in Korean](../../../docs/revisions/final.md#user-content-reading-level-1) · [Previous · Revision 3 journal-format editing](paper-3.md#user-content-reading-level-1)
 
 <div id="reading-level-2"></div>
 
@@ -18,7 +18,7 @@ The study combines two recommendation scores to rank candidate items, using user
 
 F1 combines precision and recall, MRR reflects the reciprocal rank of the first relevant item, and NDCG weights relevance by position. Results are reported at K = 5 and 10.
 
-[Same level in Korean](../../../docs/revisions/final.md#user-content-reading-level-2) · [Previous stage](paper-3.md#user-content-reading-level-2)
+[Same level in Korean](../../../docs/revisions/final.md#user-content-reading-level-2) · [Previous · Revision 3 journal-format editing](paper-3.md#user-content-reading-level-2)
 
 <div id="reading-level-3"></div>
 
@@ -26,7 +26,7 @@ F1 combines precision and recall, MRR reflects the reciprocal rank of the first 
 
 The manuscript reports improvements over HiGSP in 23 of 24 Ratings2 comparisons and 24 of 24 Ratings5 comparisons. Each denominator covers dataset, metric and cutoff combinations.
 
-[Same level in Korean](../../../docs/revisions/final.md#user-content-reading-level-3) · [Previous stage](paper-3.md#user-content-reading-level-3)
+[Same level in Korean](../../../docs/revisions/final.md#user-content-reading-level-3) · [Previous · Revision 3 journal-format editing](paper-3.md#user-content-reading-level-3)
 
 <div id="reading-level-4"></div>
 
@@ -40,7 +40,7 @@ The CiaoDVD comparison illustrates the difference between an absolute score chan
 
 Compare this result with the Ratings2 ML-1M MRR decline at K = 10 and check the dataset-specific weights when drawing conclusions.
 
-[Same level in Korean](../../../docs/revisions/final.md#user-content-reading-level-4) · [Previous stage](paper-3.md#user-content-reading-level-4)
+[Same level in Korean](../../../docs/revisions/final.md#user-content-reading-level-4) · [Previous · Revision 3 journal-format editing](paper-3.md#user-content-reading-level-4)
 
 <div id="reading-level-5"></div>
 
@@ -48,4 +48,4 @@ Compare this result with the Ratings2 ML-1M MRR decline at K = 10 and check the 
 
 This repository guide describes the earlier 10-page submission. The official KCI record is the citation and reading entry for the nine-page published edition.
 
-[Same level in Korean](../../../docs/revisions/final.md#user-content-reading-level-5) · [Previous stage](paper-3.md#user-content-reading-level-5)
+[Same level in Korean](../../../docs/revisions/final.md#user-content-reading-level-5) · [Previous · Revision 3 journal-format editing](paper-3.md#user-content-reading-level-5)

@@ -180,9 +180,7 @@ The manuscript's environment table records the environment and package versions 
 
 ## Reading the paper
 
-1.
-
-Open the final paper linked above.
+1. Open the final paper linked above.
 2. Start with the research question and method in the introduction.
 3. Read the results tables together with limitations and future work.
 

@@ -517,7 +517,7 @@ Ratings2의 ML-1M 열화와 작은 개선을 유지합니다. CiaoDVD는 K5에�
 | 파일 | 이용 방법 |
 | :---: | :--- |
 | **[공식 게재 페이지](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306)** | 전체 원문·도표 읽기 |
-| **[게재 논문 읽기](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306)** | 기존 투고 원고 편집본 |
+| **기존 투고 원고** | HWP 편집 기록 |
 
 <a name="setup"></a>
 
@@ -589,10 +589,10 @@ Ratings2의 ML-1M 열화와 작은 개선을 유지합니다. CiaoDVD는 K5에�
 | 파일 | 종류 | 바이트 | SHA-256 |
 | :--- | :--- | ---: | :--- |
 | <a id="layout18-table-22-row-1"></a> `원고단계/3차/원문_원고.pdf` | .pdf | 520699 | `205f85a39d289712bd792307ecc7493f37601ac3168c7276174e7be9a6352f21` |
-| <a id="layout18-table-22-row-2"></a> [게재 논문 읽기](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306) | .hwp | 739328 | `aa14560c9503d7ef17cc6184351964a8f91b4e9961d9b99a301abd0814a50c1b` |
-| <a id="layout18-table-22-row-3"></a> [게재 논문 읽기](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306) | .hwp | 287232 | `f144fde40deb947feb71b31dd12fd37d2e7753dd7d2d746a2214ab9755bc6082` |
-| <a id="layout18-table-22-row-4"></a> [게재 논문 읽기](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306) | .hwp | 65536 | `de6b187fe2b3ac6a193f3761fc536b4d6b2a25f83e173b7ac6a4893892919373` |
-| <a id="layout18-table-22-row-5"></a> [게재 논문 읽기](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306) | .hwp | 125440 | `78222e462610a4f63ad57ce96eab1ca7f386ad30334bcca2276b604c8f14cfdb` |
+| <a id="layout18-table-22-row-2"></a> 기존 HWP 자료 | .hwp | 739328 | `aa14560c9503d7ef17cc6184351964a8f91b4e9961d9b99a301abd0814a50c1b` |
+| <a id="layout18-table-22-row-3"></a> 기존 HWP 자료 | .hwp | 287232 | `f144fde40deb947feb71b31dd12fd37d2e7753dd7d2d746a2214ab9755bc6082` |
+| <a id="layout18-table-22-row-4"></a> 기존 HWP 자료 | .hwp | 65536 | `de6b187fe2b3ac6a193f3761fc536b4d6b2a25f83e173b7ac6a4893892919373` |
+| <a id="layout18-table-22-row-5"></a> 기존 HWP 자료 | .hwp | 125440 | `78222e462610a4f63ad57ce96eab1ca7f386ad30334bcca2276b604c8f14cfdb` |
 | <a id="layout18-table-22-row-6"></a> `원고단계/관련문서/3차/논문 최종 투고 양식.pdf` | .pdf | 276627 | `1e045c7b35391e6c59960d3007c3a721c3fe381eef1ca53a7f68a6182491739e` |
 | <a id="layout18-table-22-row-7"></a> `원고단계/관련문서/3차/논문투고양식_2026.pdf` | .pdf | 255450 | `a2ed4c61c311cf2986cf4510e3de12f014fa25993ee2265b682499b45280c697` |
 

@@ -509,7 +509,7 @@ Ratings2의 ML-1M 열화와 작은 개선을 유지합니다. CiaoDVD는 K5에�
 | 파일 | 이용 방법 |
 | :---: | :--- |
 | **[공식 게재 페이지](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306)** | 전체 원문·도표 읽기 |
-| **[게재 논문 읽기](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306)** | 기존 투고 원고 편집본 |
+| **기존 투고 원고** | HWP 편집 기록 |
 
 <a name="setup"></a>
 
@@ -579,8 +579,8 @@ Ratings2의 ML-1M 열화와 작은 개선을 유지합니다. CiaoDVD는 K5에�
 | 파일 | 종류 | 바이트 | SHA-256 |
 | :--- | :--- | ---: | :--- |
 | <a id="layout18-table-22-row-1"></a> `원고단계/2차/원고.pdf` | .pdf | 402989 | `15c7d79c61032e3a8df436910de78617604af5314850a239d1158802e60277fc` |
-| <a id="layout18-table-22-row-2"></a> [게재 논문 읽기](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306) | .hwp | 287232 | `f144fde40deb947feb71b31dd12fd37d2e7753dd7d2d746a2214ab9755bc6082` |
-| <a id="layout18-table-22-row-3"></a> [게재 논문 읽기](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306) | .hwp | 86528 | `362bb6eb3a0397902b3352c6a103fd22dfcef55b6f730abf3659adc1040972ac` |
+| <a id="layout18-table-22-row-2"></a> 기존 HWP 자료 | .hwp | 287232 | `f144fde40deb947feb71b31dd12fd37d2e7753dd7d2d746a2214ab9755bc6082` |
+| <a id="layout18-table-22-row-3"></a> 기존 HWP 자료 | .hwp | 86528 | `362bb6eb3a0397902b3352c6a103fd22dfcef55b6f730abf3659adc1040972ac` |
 
 </details>
 

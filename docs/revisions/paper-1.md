@@ -517,7 +517,7 @@ Ratings2의 ML-1M 열화와 작은 개선을 유지합니다. CiaoDVD는 K5에�
 | 파일 | 이용 방법 |
 | :---: | :--- |
 | **[공식 게재 페이지](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306)** | 전체 원문·도표 읽기 |
-| **[게재 논문 읽기](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306)** | 기존 투고 원고 편집본 |
+| **기존 투고 원고** | HWP 편집 기록 |
 
 <a name="setup"></a>
 
@@ -590,12 +590,12 @@ Ratings2의 ML-1M 열화와 작은 개선을 유지합니다. CiaoDVD는 K5에�
 | :--- | :--- | ---: | :--- |
 | <a id="layout18-table-22-row-1"></a> `원고단계/1차/06.17_원고.pdf` | .pdf | 990860 | `2cbeeb844d29e0b2ff9678e53af9e125ddac87f5cdc44262e984203891afa99f` |
 | <a id="layout18-table-22-row-2"></a> `원고단계/1차/06.29_영문_원고.pdf` | .pdf | 390409 | `5ffd68fd8e8cffa632d2f9ec30cdb96481f26507ae54110076fc3bd1f1645b71` |
-| <a id="layout18-table-22-row-3"></a> [게재 논문 읽기](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306) | .hwp | 1359360 | `76d62566214e255710bfcd65a195238fc8d06fafa56be8245c0ef391ba724752` |
-| <a id="layout18-table-22-row-4"></a> [게재 논문 읽기](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306) | .hwp | 858112 | `884e8c7373aa44f1cdf2bb7327bfd4132414e6f18a33f589dc1f9735a7c60656` |
-| <a id="layout18-table-22-row-5"></a> [게재 논문 읽기](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306) (이전 기록의 원고 명: 원고 단계/1차/mainDocument-1[26M-07-082]-Original_1.hwp) | .hwp | 262144 | `c0c6ed9a59d60c7687e4a91d028e05f53f9e19738ad34ddb3ce168f387f0d982` |
-| <a id="layout18-table-22-row-6"></a> [게재 논문 읽기](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306) | .hwp | 286208 | `a7a1c23e62df80ee179f456186ff2ccf0b412f79c90dd7b68566ed572c34545d` |
-| <a id="layout18-table-22-row-7"></a> [게재 논문 읽기](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306) | .hwp | 282624 | `dc3b2ed80ba74003b4cfa57ed5e23be51e1d77a522579b5278b579d1d914e481` |
-| <a id="layout18-table-22-row-8"></a> [게재 논문 읽기](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306) | .hwp | 125440 | `78222e462610a4f63ad57ce96eab1ca7f386ad30334bcca2276b604c8f14cfdb` |
+| <a id="layout18-table-22-row-3"></a> 기존 HWP 자료 | .hwp | 1359360 | `76d62566214e255710bfcd65a195238fc8d06fafa56be8245c0ef391ba724752` |
+| <a id="layout18-table-22-row-4"></a> 기존 HWP 자료 | .hwp | 858112 | `884e8c7373aa44f1cdf2bb7327bfd4132414e6f18a33f589dc1f9735a7c60656` |
+| <a id="layout18-table-22-row-5"></a> 기존 HWP 자료 (이전 기록의 원고 명: 원고 단계/1차/mainDocument-1[26M-07-082]-Original_1.hwp) | .hwp | 262144 | `c0c6ed9a59d60c7687e4a91d028e05f53f9e19738ad34ddb3ce168f387f0d982` |
+| <a id="layout18-table-22-row-6"></a> 기존 HWP 자료 | .hwp | 286208 | `a7a1c23e62df80ee179f456186ff2ccf0b412f79c90dd7b68566ed572c34545d` |
+| <a id="layout18-table-22-row-7"></a> 기존 HWP 자료 | .hwp | 282624 | `dc3b2ed80ba74003b4cfa57ed5e23be51e1d77a522579b5278b579d1d914e481` |
+| <a id="layout18-table-22-row-8"></a> 기존 HWP 자료 | .hwp | 125440 | `78222e462610a4f63ad57ce96eab1ca7f386ad30334bcca2276b604c8f14cfdb` |
 | <a id="layout18-table-22-row-9"></a> `원고단계/관련문서/1차/희찬이 형 논문 그림/논문 그림.pptx` | .pptx | 406977 | `9836bb2573d21d417a08edcedffeccc617b49d40e083b3295da9144a781111e7` |
 | <a id="layout18-table-22-row-10"></a> [원고단계/1차/그림/논문 그림.pptx](../../%EC%9B%90%EA%B3%A0%EB%8B%A8%EA%B3%84/1%EC%B0%A8/%EA%B7%B8%EB%A6%BC/%E1%84%82%E1%85%A9%E1%86%AB%E1%84%86%E1%85%AE%E1%86%AB%20%E1%84%80%E1%85%B3%E1%84%85%E1%85%B5%E1%86%B7.pptx) | .pptx | 406977 | `9836bb2573d21d417a08edcedffeccc617b49d40e083b3295da9144a781111e7` |
 | <a id="layout18-table-22-row-11"></a> [원고단계/1차/그림/그림 1.png](../../%EC%9B%90%EA%B3%A0%EB%8B%A8%EA%B3%84/1%EC%B0%A8/%EA%B7%B8%EB%A6%BC/%EA%B7%B8%EB%A6%BC1.png) | .png | 21190 | `97d5f42dcb92f7f411a0d0f4e75872e7e12c7cab4143ba8e4676054f4b61d87b` |

@@ -29,11 +29,11 @@ This study produces recommendation rankings using graph filters that incorporate
 
 | Reading level | What the guide covers |
 | :--- | :--- |
-| **[Level 1 · Beginner](docs/levels/level1.md)**<br>[한국어](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md) | Unfamiliar terms and concrete examples from input to result |
-| **[Level 2 · Explorer](docs/levels/level2.md)**<br>[한국어](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md) | The relationships between key concepts and processing steps |
-| **[Level 3 · Practitioner](docs/levels/level3.md)**<br>[한국어](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md) | Experiment and usage procedures, and how to interpret results |
-| **[Level 4 · Advanced](docs/levels/level4.md)**<br>[한국어](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md) | Code structure, settings, design choices, and constraints |
-| **[Level 5 · Expert](docs/levels/level5.md)**<br>[한국어](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md) | Papers, protocols, denominators, leakage, and unverified scope |
+| **[Level 1 · Beginner](docs/levels/level1.md)**<br>[한국어](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md) | See how different ratings for the same item can change a recommendation ranking. |
+| **[Level 2 · Explorer](docs/levels/level2.md)**<br>[한국어](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md) | Follow how scores from the interaction graph and rating-threshold graph are combined. |
+| **[Level 3 · Practitioner](docs/levels/level3.md)**<br>[한국어](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md) | Compare F1, MRR and NDCG at the same recommendation cutoff for each dataset. |
+| **[Level 4 · Advanced](docs/levels/level4.md)**<br>[한국어](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md) | Check which conditions to hold fixed when comparing rating thresholds and score weights. |
+| **[Level 5 · Expert](docs/levels/level5.md)**<br>[한국어](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md) | Check the experiment split and baseline, and distinguish early manuscripts from the KCI publication. |
 
 **Read the published paper:** The paper by 김희찬·곽윤석·김남기 was published in 사물인터넷융복합논문지 12(5), pages 25–33, 2026.10.
 

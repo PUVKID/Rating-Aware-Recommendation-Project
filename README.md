@@ -63,7 +63,7 @@ Performance Improvement of Recommendation Systems using User Evaluation Informat
 
 </details>
 
-<a id="-연구-핵심"></a>
+<div id="-연구-핵심"></div>
 
 ## 연구 요약
 
@@ -80,9 +80,9 @@ Performance Improvement of Recommendation Systems using User Evaluation Informat
 
 [KCI 논문 정보](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306)
 
-<a name="input-processing-output"></a>
+<div id="input-processing-output"></div>
 
-<a id="-입력처리출력"></a>
+<div id="-입력처리출력"></div>
 
 ## 입력·처리·출력
 
@@ -95,7 +95,7 @@ Performance Improvement of Recommendation Systems using User Evaluation Informat
 
 ---
 
-<a id="-논문과-최신-자료"></a>
+<div id="-논문과-최신-자료"></div>
 
 ## 논문과 최신 자료
 
@@ -105,7 +105,7 @@ Performance Improvement of Recommendation Systems using User Evaluation Informat
 
 [자료별 설명](docs/PAPERS.md) · [코드 차수와 변경 이력](docs/REVISION_INDEX.md)
 
-<a id="️-차수별-프로젝트-안내"></a>
+<div id="️-차수별-프로젝트-안내"></div>
 
 ## 전체 차수
 
@@ -116,7 +116,7 @@ Performance Improvement of Recommendation Systems using User Evaluation Informat
 | **[3차 · 사물인터넷학회 양식 원고](docs/revisions/paper-3.md) · [English](en/docs/revisions/paper-3.md)** | 국영문 초록·제목·양식을 정리한 편집 단계이며, 같은 연구의 여러 참고문헌 판을 구분해 읽습니다. | [폴더](%EB%85%BC%EB%AC%B8)<br>[전체 비교](docs/revision-diffs/paper-3-%EC%97%B4%EB%9E%8C.md) |
 | **[최종 원고](docs/revisions/final.md) · [English](en/docs/revisions/final.md)** | <a id="layout18-table-4-row-4-field-1"></a>사용자 평점 정보를 기존 상호 작용 그래프와 결합해 추천 순위의 성능을 비교한 당시 10쪽 투고 원고를 설명하는 단계입니다.<br>현재 9쪽 게재본은 공식 KCI 페이지에서 확인합니다. | [폴더](%EB%85%BC%EB%AC%B8)<br>[전체 비교](docs/revision-diffs/final-%EC%97%B4%EB%9E%8C.md) |
 
-<a id="-프로젝트-소개"></a>
+<div id="-프로젝트-소개"></div>
 
 ## 연구 방법
 
@@ -142,8 +142,8 @@ E --> F
 F --> G[추천 순위와 지표 평가]
 ```
 
-<a name="structure"></a>
-<a id="-저장소-구성"></a>
+<div id="structure"></div>
+<div id="-저장소-구성"></div>
 
 ## 저장소 구성
 
@@ -157,7 +157,7 @@ F --> G[추천 순위와 지표 평가]
 
 - [KCI 게재 논문 정보](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306)
 
-<a id="-평점-정보와-가중-결합"></a>
+<div id="-평점-정보와-가중-결합"></div>
 
 ## 평점 정보와 가중 결합
 
@@ -169,8 +169,8 @@ ML-100K, ML-Latest-Small, ML-1M, CiaoDVD를 사용한 비교를 설명합니다.
 
 실험 설정은 alpha1 0.3, alpha2 0.7, 필터 차수 8, 특이 성분 수 256, 군집 수 5, random_state 2024입니다. 당시의 환경과 패키지 버전은 원고의 환경 표에 정리했습니다.
 
-<a name="quick-start"></a>
-<a id="-원고-읽기"></a>
+<div id="quick-start"></div>
+<div id="-원고-읽기"></div>
 
 ## 원고 읽기
 
@@ -182,8 +182,8 @@ ML-100K, ML-Latest-Small, ML-1M, CiaoDVD를 사용한 비교를 설명합니다.
 
 사용자 평점과 상호작용 그래프를 결합한 추천 방법과 데이터셋별 비교 결과를 담은 연구 논문을 수록했습니다.
 
-<a name="data"></a>
-<a id="-자료-구성과-결과-해석"></a>
+<div id="data"></div>
+<div id="-자료-구성과-결과-해석"></div>
 
 ## 자료 구성과 결과 해석
 
@@ -218,7 +218,7 @@ F1은 추천 목록의 정밀도·재현율을 함께, MRR은 정답의 순위�
 
 실행시간·메모리 측정, 추가 그래프의 처리 비용과 통계적 유의성 검증은 후속 과제입니다. 그래프 가중치의 영향도 함께 평가할 필요가 있습니다.
 
-<a id="-문제-해결"></a>
+<div id="-문제-해결"></div>
 
 ## 문제 해결
 
@@ -230,7 +230,7 @@ F1은 추천 목록의 정밀도·재현율을 함께, MRR은 정답의 순위�
 
 최종 게재본의 서지정보는 [공식 게재 페이지](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306)에서 확인할 수 있습니다. 이전 초안은 해당 차수의 자료로 구분합니다.
 
-<a id="-현재-첨부-문서"></a>
+<div id="-현재-첨부-문서"></div>
 
 ## 최신 문서와 변경 이력
 
@@ -246,7 +246,7 @@ F1은 추천 목록의 정밀도·재현율을 함께, MRR은 정답의 순위�
 
 <a name="research-details"></a>
 
-<a id="-연구구현의-세부-흐름"></a>
+<div id="-연구구현의-세부-흐름"></div>
 
 ## 차수별 방법과 조건
 

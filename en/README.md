@@ -80,7 +80,7 @@ It describes the recommendation-graph construction and dataset-specific comparis
 
 [Article record on KCI](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306)
 
-<a name="input-processing-output"></a>
+<div id="input-processing-output"></div>
 
 <a id="-입력처리출력"></a>
 
@@ -142,7 +142,7 @@ E --> F
 F --> G[Recommendation rankings and metric evaluation]
 ```
 
-<a name="structure"></a>
+<div id="structure"></div>
 <a id="-저장소-구성"></a>
 
 ## Repository structure
@@ -175,7 +175,7 @@ Experiment settings are alpha1 0.3, alpha2 0.7, filter order 8, 256 singular com
 
 The manuscript's environment table records the environment and package versions used at that time.
 
-<a name="quick-start"></a>
+<div id="quick-start"></div>
 <a id="-원고-읽기"></a>
 
 ## Reading the paper
@@ -188,7 +188,7 @@ Open the final paper linked above.
 
 The research paper describes a recommendation method combining user ratings and interaction graphs, with comparisons for each dataset.
 
-<a name="data"></a>
+<div id="data"></div>
 <a id="-자료-구성과-결과-해석"></a>
 
 ## Materials and interpretation

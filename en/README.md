@@ -35,7 +35,7 @@ This study produces recommendation rankings using graph filters that incorporate
 | **[Level 4 · Advanced](docs/levels/level4.md)**<br>[한국어](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md) | Check which conditions to hold fixed when comparing rating thresholds and score weights. |
 | **[Level 5 · Expert](docs/levels/level5.md)**<br>[한국어](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md) | Check the experiment split and baseline, and distinguish early manuscripts from the KCI publication. |
 
-**Read the published paper:** The paper by 김희찬·곽윤석·김남기 was published in 사물인터넷융복합논문지 12(5), pages 25–33, 2026.10.
+**Read the published paper:** Heechan Kim, Yunsuk Kwak, and Namgi Kim published the paper in the *Journal of Internet of Things and Convergence*, 12(5), pp. 25–33, in October 2026.
 
 The [official KCI page](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306) lists the publication details and abstract for the nine-page article. The [KoreaScience article record](https://koreascience.kr/article/JAKO202632254063757.page?lang=en) provides another route to the publication details and abstract.
 
@@ -120,9 +120,9 @@ It describes the recommendation-graph construction and dataset-specific comparis
 
 ## Research method
 
-Authors: **김희찬 · 곽윤석 · 김남기** (names as credited in the paper)
+**Authors** — Heechan Kim, Yunsuk Kwak, and Namgi Kim
 
-The research manuscript was prepared in the **사물인터넷융복합논문지** format of 한국사물인터넷학회.
+The manuscript follows the format of the *Journal of Internet of Things and Convergence*, published by the Korea Internet of Things Society.
 
 | Component | What the manuscript covers |
 | :--- | :--- |
@@ -369,7 +369,7 @@ An editing stage for Korean/English abstracts, titles, and formatting; distingui
 
 | Component | Content |
 | :--- | :--- |
-| <a id="layout18-table-15-row-1"></a> Formatting | Review the title, Korean/English abstracts, and manuscript structure in 한국사물인터넷학회 format. |
+| <a id="layout18-table-15-row-1"></a> Formatting | Review the title, the Korean and English abstracts, and the manuscript structure using the Korea Internet of Things Society’s format. |
 | <a id="layout18-table-15-row-2"></a> Version identity | 12.hwp differs from the final manuscript in its reference editing.<br>Do not force it to match a similarly named PDF. |
 | <a id="layout18-table-15-row-3"></a> Rating graphs | Construct Ratings2/Ratings5 using rating information at thresholds of at least 2/5. |
 | <a id="layout18-table-15-row-4"></a> Dual workflows | Combine the original complete-interaction workflow with the rating-information workflow. |

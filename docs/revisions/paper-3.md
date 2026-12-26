@@ -34,7 +34,9 @@
 
 <div id="reading-level-1"></div>
 
-## LEVEL 1 - Beginner
+<div id="level-1---beginner"></div>
+
+## 레벨 1 · 입문
 
 [English · same level](../../en/docs/revisions/paper-3.md#user-content-reading-level-1)
 
@@ -136,7 +138,9 @@ Ratings2는 24개 비교 중 23개, Ratings5는 24개 모두 향상을 보고합
 
 <div id="reading-level-2"></div>
 
-## LEVEL 2 - Explorer
+<div id="level-2---explorer"></div>
+
+## 레벨 2 · 초급
 
 [English · same level](../../en/docs/revisions/paper-3.md#user-content-reading-level-2)
 
@@ -240,7 +244,9 @@ MRR·F1·NDCG는 다른 평가이므로 일부 개선만으로 전부 우수하�
 
 <div id="reading-level-3"></div>
 
-## LEVEL 3 - Practitioner
+<div id="level-3---practitioner"></div>
+
+## 레벨 3 · 중급
 
 [English · same level](../../en/docs/revisions/paper-3.md#user-content-reading-level-3)
 
@@ -342,7 +348,9 @@ ML-100K·ML-Latest-Small·ML-1M·CiaoDVD의 자료 조건을 확인합니다. Ra
 
 <div id="reading-level-4"></div>
 
-## LEVEL 4 - Advanced
+<div id="level-4---advanced"></div>
+
+## 레벨 4 · 고급
 
 [English · same level](../../en/docs/revisions/paper-3.md#user-content-reading-level-4)
 
@@ -444,7 +452,9 @@ Ratings2의 ML-1M 열화와 작은 개선을 유지합니다. CiaoDVD는 K5에�
 
 <div id="reading-level-5"></div>
 
-## LEVEL 5 - Expert
+<div id="level-5---expert"></div>
+
+## 레벨 5 · 전문가
 
 [English · same level](../../en/docs/revisions/paper-3.md#user-content-reading-level-5)
 

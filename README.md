@@ -37,7 +37,7 @@
 
 **논문 읽기:** 김희찬·곽윤석·김남기의 논문은 사물인터넷융복합논문지 12(5), 25–33쪽, 2026년 10월에 게재되었습니다.
 
-전체 9쪽 게재본은 [공식 KCI 페이지](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306)에서 읽을 수 있습니다.
+9쪽 게재본의 서지정보와 초록은 [공식 KCI 페이지](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306)에서 확인할 수 있습니다. 상세 화면에 PDF 다운로드 버튼이 표시됩니다.
 
 표지의 DOI는 10.20465/KIOTS.2026.12.5.025이며 온라인 읽기는 KCI로 안내합니다.
 
@@ -78,7 +78,7 @@ Performance Improvement of Recommendation Systems using User Evaluation Informat
 
 <a name="preview"></a>
 
-[근거 파일 보기](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306)
+[KCI 논문 정보](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306)
 
 <a name="input-processing-output"></a>
 
@@ -99,7 +99,7 @@ Performance Improvement of Recommendation Systems using User Evaluation Informat
 
 ## 논문과 최신 자료
 
-| 자료 | 원문 파일 |
+| 자료 | 논문 페이지 |
 | :--- | :---: |
 | **최종 논문 · 평점 기반 추천** | [공식 게재 페이지](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306) |
 
@@ -155,7 +155,7 @@ F --> G[추천 순위와 지표 평가]
     └── 최종_논문.pdf
 ```
 
-- [전체 최종 원고](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306)
+- [KCI 게재 논문 정보](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306)
 
 <a id="-평점-정보와-가중-결합"></a>
 
@@ -228,7 +228,7 @@ F1은 추천 목록의 정밀도·재현율을 함께, MRR은 정답의 순위�
 | **모든 지표가 개선 되었나요?** | Ratings2의 ML-1M MRR @10 감소를 포함하여 조건별 결과를 확인하세요. |
 | **상대 개선율이 크게 보입니다.** | 낮은 기준 점수에서는 상대율이 커질 수 있으므로 절대 점수 차이도 함께 보세요. |
 
-현재 최종 원고는 [공식 게재 페이지](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306)입니다. 이전 초안은 해당 차수의 자료로 구분합니다.
+최종 게재본의 서지정보는 [공식 게재 페이지](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306)에서 확인할 수 있습니다. 이전 초안은 해당 차수의 자료로 구분합니다.
 
 <a id="-현재-첨부-문서"></a>
 

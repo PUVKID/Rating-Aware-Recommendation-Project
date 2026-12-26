@@ -37,7 +37,7 @@ This study produces recommendation rankings using graph filters that incorporate
 
 **Read the published paper:** The paper by 김희찬·곽윤석·김남기 was published in 사물인터넷융복합논문지 12(5), pages 25–33, 2026.10.
 
-Read the complete 9-page published version through the [official KCI page](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306).
+The [official KCI page](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306) lists the publication details and abstract for the nine-page article. The page also displays a PDF download button.
 
 The cover gives DOI 10.20465/KIOTS.2026.12.5.025; KCI is the reading link.
 
@@ -78,7 +78,7 @@ It describes the recommendation-graph construction and dataset-specific comparis
 
 <a name="preview"></a>
 
-[Open the source](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306)
+[Article record on KCI](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306)
 
 <a name="input-processing-output"></a>
 
@@ -99,7 +99,7 @@ It describes the recommendation-graph construction and dataset-specific comparis
 
 ## Paper and current materials
 
-| Material | Original source |
+| Material | Publication page |
 | :--- | :--- |
 | **Final paper · Rating-aware recommendations** | [Official publication page](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306) |
 
@@ -155,7 +155,7 @@ F --> G[Recommendation rankings and metric evaluation]
     └── 최종_논문.pdf
 ```
 
-- [Complete final paper](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306)
+- [Published article record on KCI](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306)
 
 <a id="-평점-정보와-가중-결합"></a>
 
@@ -248,7 +248,7 @@ The influence of graph weights also needs evaluation.
 | **Did every metric improve?** | Check condition-specific results, including the Ratings2 decrease in ML-1M MRR @10. |
 | **A relative improvement looks large.** | Relative percentages can be large when the baseline score is low; also inspect absolute score differences. |
 
-The current final paper is on the [official publication page](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306). Earlier drafts belong to their own revision records.
+The [official publication page](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306) lists the details of the published article. Earlier drafts belong to their own revision records.
 
 <a id="-현재-첨부-문서"></a>
 

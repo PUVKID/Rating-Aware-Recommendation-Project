@@ -1,6 +1,6 @@
 # Final submission · Ranking results and the published paper
 
-[Project overview](../../README.md) · [한국어](../../../docs/revisions/final.md) · [Published paper on KCI](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306)
+[Project overview](../../README.md) · [한국어](../../../docs/revisions/final.md) · [Published paper on KCI](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306) · [KoreaScience article record](https://koreascience.kr/article/JAKO202632254063757.page?lang=en)
 
 [1 Beginner](#user-content-reading-level-1) · [2 Explorer](#user-content-reading-level-2) · [3 Practitioner](#user-content-reading-level-3) · [4 Advanced](#user-content-reading-level-4) · [5 Expert](#user-content-reading-level-5)
 

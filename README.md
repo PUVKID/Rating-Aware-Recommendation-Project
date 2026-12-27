@@ -103,7 +103,7 @@ Performance Improvement of Recommendation Systems using User Evaluation Informat
 | :--- | :---: |
 | **최종 논문 · 평점 기반 추천** | [공식 게재 페이지](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306) |
 
-[자료별 설명](docs/PAPERS.md) · [코드 차수와 변경 이력](docs/REVISION_INDEX.md)
+[자료별 설명](docs/PAPERS.md) · [코드 차수와 변경 이력](docs/REVISION_INDEX.md) · [English revision index](en/docs/REVISION_INDEX.md)
 
 <div id="️-차수별-프로젝트-안내"></div>
 

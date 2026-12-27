@@ -103,7 +103,7 @@ It describes the recommendation-graph construction and dataset-specific comparis
 | :--- | :--- |
 | **Final paper · Rating-aware recommendations** | [Official publication page](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003399306) |
 
-[Material descriptions (Korean source)](../docs/PAPERS.md) · [Code revisions and change history (Korean source)](../docs/REVISION_INDEX.md)
+[Material descriptions (Korean source)](../docs/PAPERS.md) · [Code revisions and change history (Korean source)](../docs/REVISION_INDEX.md) · [English revision index](docs/REVISION_INDEX.md)
 
 <a id="️-차수별-프로젝트-안내"></a>
 

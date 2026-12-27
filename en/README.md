@@ -131,6 +131,11 @@ The manuscript follows the format of the *Journal of Internet of Things and Conv
 | **Weighted combination** | Combine predictions from the original HiGSP workflow and the rating-based workflow. |
 | **Recommendation metrics** | Compare F1, MRR, and NDCG across four datasets at K = 5·10. |
 
+![Flow diagram · User-item interactions and ratings → Original interaction graph → Rating-threshold graph → Clustering and graph filtering → Weighted combination → Recommendation rankings and metric evaluation](../docs/images/portfolio-flow/91d931dfb8ca12cb.png)
+
+<details>
+<summary>Mermaid source</summary>
+
 ```mermaid
 flowchart LR
 A[User-item interactions and ratings] --> B[Original interaction graph]
@@ -141,6 +146,8 @@ D --> F[Weighted combination]
 E --> F
 F --> G[Recommendation rankings and metric evaluation]
 ```
+
+</details>
 
 <div id="structure"></div>
 <a id="-저장소-구성"></a>

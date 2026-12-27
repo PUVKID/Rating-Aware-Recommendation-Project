@@ -131,6 +131,11 @@ Performance Improvement of Recommendation Systems using User Evaluation Informat
 | **가중 결합** | 기존 HiGSP 경로와 평점 기반 경로의 예측을 결합합니다. |
 | **추천 지표 비교** | 네 데이터셋의 F1·MRR·NDCG를 K = 5·10에서 비교합니다. |
 
+![흐름도 · 사용자·아이템 상호작용과 평점 → 기존 상호작용 그래프 → 평점 임계값 그래프 → 군집·그래프 필터링 → 가중 결합 → 추천 순위와 지표 평가](docs/images/portfolio-flow/b7efca52c82132fb.png)
+
+<details>
+<summary>Mermaid 원문</summary>
+
 ```mermaid
 flowchart LR
 A[사용자·아이템 상호작용과 평점] --> B[기존 상호작용 그래프]
@@ -141,6 +146,8 @@ D --> F[가중 결합]
 E --> F
 F --> G[추천 순위와 지표 평가]
 ```
+
+</details>
 
 <div id="structure"></div>
 <div id="-저장소-구성"></div>
